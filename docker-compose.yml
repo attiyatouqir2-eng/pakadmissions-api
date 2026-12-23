@@ -1,0 +1,42 @@
+x-app: &app
+  build: .
+  image: pakadmissions-api
+  restart: unless-stopped
+  environment:
+    REDIS_URL: redis://redis:6379/0
+  volumes:
+    - admissions-data:/app/data
+
+services:
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 10
+
+  api:
+    <<: *app
+    ports:
+      - "8000:8000"
+
+  worker:
+    <<: *app
+    command: ["sh", "-c", "rq worker --url $$REDIS_URL admissions"]
+    depends_on:
+      redis:
+        condition: service_healthy
+
+  scheduler:
+    <<: *app
+    command: ["python", "scheduler.py"]
+    depends_on:
+      redis:
+        condition: service_healthy
+
+volumes:
+  admissions-data:
+  redis-data:

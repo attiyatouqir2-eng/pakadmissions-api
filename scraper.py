@@ -1,4 +1,9 @@
-"""Scrape pakadmissions.com into data/admissions.json.  Run: python scraper.py [--pages 1]"""
+"""Scrape pakadmissions.com into data/admissions.json.
+
+Import-safe: importing this module does nothing. Run it with:
+    python scraper.py [--pages 1]
+or call scrape(max_pages=...) from another module (for example the RQ worker).
+"""
 import argparse
 import json
 import re
@@ -14,18 +19,20 @@ from bs4 import BeautifulSoup
 SITE = "https://www.pakadmissions.com"
 LIST_URL = f"{SITE}/admissions"
 PROVINCES = ["punjab", "sindh", "kpk", "balochistan", "ajk", "gb", "ict", "forces"]
-# Discipline filter pages on the website
-DISCIPLINES = {"Arts and Humanities": "arts-and-humanities",
-               "General": "general",
-               "General / Other": "general-other"}
+DISCIPLINES = {
+    "Arts and Humanities": "arts-and-humanities",
+    "General": "general",
+    "General / Other": "general-other",
+}
 OUTPUT = Path("data/admissions.json")
+
 http = requests.Session()
 http.headers["User-Agent"] = "pakadmissions-api student project"
 
 
 def get_soup(url):
     for attempt in range(3):
-        time.sleep(1 + attempt * 3)  # be polite, wait longer on retries
+        time.sleep(1 + attempt * 3)  # be polite; wait longer on retries
         try:
             response = http.get(url, timeout=30)
             response.raise_for_status()
@@ -61,9 +68,15 @@ def slugify(name):
 
 def guess_level(program):
     """Single-admission pages do not state the level, so read it from the name."""
-    for pattern, level in [(r"PhD", "doctorate"), (r"MPhil", "mphil"), (r"(MS|MSc|MBA|MSN)\b", "master"),
-                           (r"ADP\b", "associate degree"), (r"(BS|BSc|BSN|BBA|BEd)\b", "bachelor"),
-                           (r"Diploma", "diploma")]:
+    rules = [
+        (r"PhD", "doctorate"),
+        (r"MPhil", "mphil"),
+        (r"(MS|MSc|MBA|MSN)\b", "master"),
+        (r"ADP\b", "associate degree"),
+        (r"(BS|BSc|BSN|BBA|BEd)\b", "bachelor"),
+        (r"Diploma", "diploma"),
+    ]
+    for pattern, level in rules:
         if re.match(pattern, program, re.I):
             return level
     return "other"
@@ -154,11 +167,15 @@ def listing_rows(page_url, max_pages):
             session = tr.select_one("td a[href] ~ span")
             date = tr.select_one(".deadline-date-btn")
             if link and session:
-                row = (link["href"], clean(link.get_text()), clean(session.get_text()),
-                       iso_date(date.get_text()) if date else None)
+                row = (
+                    link["href"],
+                    clean(link.get_text()),
+                    clean(session.get_text()),
+                    iso_date(date.get_text()) if date else None,
+                )
                 if row not in rows and row not in new:
                     new.append(row)
-        # pages can repeat rows, so only stop after two pages with nothing new
+        # pages can repeat rows, so stop only after two pages with nothing new
         empty = 0 if new else empty + 1
         if empty == 2:
             break
@@ -201,10 +218,12 @@ def add_disciplines(universities, discipline_rows, total_rows):
         print(f"{discipline}: {matched} admissions")
 
 
-def scrape(max_pages):
+def scrape(max_pages=100):
+    """Build data/admissions.json. Raises RuntimeError on bad runs and keeps the old file."""
     universities, pages, failed = {}, {}, 0
-    # The site's page order changes between requests and one list misses entries,
-    # so combine the main list (read twice) with the province and discipline lists.
+
+    # The site's order changes between requests and a single list misses entries,
+    # so combine the main list (read twice), province lists and discipline lists.
     rows = listing_rows(LIST_URL, max_pages) + listing_rows(LIST_URL, max_pages)
     for province in PROVINCES:
         rows += extra_rows(province, max_pages)
@@ -212,10 +231,12 @@ def scrape(max_pages):
     for found in discipline_rows.values():
         rows += found
     rows = list(dict.fromkeys(rows))
+
     today = datetime.now(ZoneInfo("Asia/Karachi")).date().isoformat()
     # open only the pages that can still have an open admission
     links = list(dict.fromkeys(row[0] for row in rows if not row[3] or row[3] >= today))
     print(f"{len(rows)} rows listed, {len(links)} pages still open")
+
     for count, url in enumerate(links, 1):
         try:
             soup = get_soup(url)
@@ -226,6 +247,7 @@ def scrape(max_pages):
                     continue
                 soup = get_soup(url)
             pages[url] = True
+
             info = details(soup)
             if soup.select_one(".session-block"):
                 university = parse_university(soup)
@@ -240,21 +262,31 @@ def scrape(max_pages):
                 print(f"Skipped (unknown layout): {url}")
                 failed += 1
                 continue
+
             merge(universities, university)
             print(f"{count}/{len(links)} {university['name']}")
         except Exception as error:  # one bad page must not stop the run
             print(f"Failed: {url}: {error}")
             failed += 1
+
     if not universities or failed > len(links) * 0.1:
-        raise SystemExit(f"{failed} pages failed. Old data was kept.")
+        raise RuntimeError(f"{failed} pages failed. Old data was kept.")
+
     add_disciplines(universities, discipline_rows, len(rows))
-    OUTPUT.parent.mkdir(exist_ok=True)
-    OUTPUT.write_text(json.dumps(list(universities.values()), indent=2, ensure_ascii=False),
-                      encoding="utf-8")
+
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    temp = OUTPUT.with_suffix(".tmp")
+    temp.write_text(
+        json.dumps(list(universities.values()), indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+    temp.replace(OUTPUT)
     print(f"Saved {len(universities)} universities, {failed} failed")
+    return len(universities), failed
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
+    parser = argparse.ArgumentParser(description="Refresh data/admissions.json")
     parser.add_argument("--pages", type=int, default=100)
-    scrape(parser.parse_args().pages)
+    args = parser.parse_args()
+    scrape(max_pages=args.pages)
