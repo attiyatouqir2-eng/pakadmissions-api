@@ -1,355 +1,5 @@
 [
   {
-    "slug": "postgraduate-college-of-nursing-punjab-lahore-pg-con",
-    "name": "Postgraduate College of Nursing Punjab, Lahore (PG-CON)",
-    "source_url": "https://www.pakadmissions.com/postgraduate-college-of-nursing-punjab-lahore-pg-con",
-    "city": "Lahore",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "Nursing",
-    "website": "",
-    "admissions": [
-      {
-        "session": "Admissions 2026-27",
-        "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/postgraduate-college-of-nursing-punjab-lahore-pg-con-admissions-2026-27",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Nursing Post RN",
-            "level": "bachelor"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "dua-institute-of-nursing-hyderabad",
-    "name": "Dua Institute of Nursing Hyderabad",
-    "source_url": "https://www.pakadmissions.com/dua-institute-of-nursing-hyderabad",
-    "city": "Hyderabad",
-    "province": "sindh",
-    "sector": "private",
-    "kind": "Nursing",
-    "website": "",
-    "admissions": [
-      {
-        "session": "BSN Admission 2026",
-        "deadline": "2026-12-30",
-        "source_url": "https://www.pakadmissions.com/dua-institute-of-nursing-hyderabad-bsn-admission-2026",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Nursing",
-            "level": "bachelor"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "college-of-nursing-dgmc-dhq-dera-ghazi-khan-con-dgmc",
-    "name": "College of Nursing, DGMC / DHQ, Dera Ghazi Khan (CON-DGMC)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-dgmc-dhq-dera-ghazi-khan-con-dgmc",
-    "city": "Dera Ghazi Khan",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "Nursing",
-    "website": "https://www.uhs.edu.pk/",
-    "admissions": [
-      {
-        "session": "Admissions 2026-27",
-        "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-dgmc-dhq-dera-ghazi-khan-con-dgmc-admissions-2026-27",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Nursing Post RN",
-            "level": "bachelor"
-          }
-        ]
-      },
-      {
-        "session": "Admission 2026-2027",
-        "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-dgmc-dhq-dera-ghazi-khan-con-dgmc-admission-2026-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Lady Health Visitor (LHV)",
-            "level": "other"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "forman-christian-college-fcc",
-    "name": "Forman Christian College (FCC)",
-    "source_url": "https://www.pakadmissions.com/forman-christian-college-fcc",
-    "city": "Lahore",
-    "province": "punjab",
-    "sector": "private",
-    "kind": "General",
-    "website": "https://www.fccollege.edu.pk",
-    "admissions": [
-      {
-        "session": "Spring Admissions 2027",
-        "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/forman-christian-college-fcc-spring-admissions-2027",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Programs (26 Majors)",
-            "level": "bachelor"
-          },
-          {
-            "name": "PhD Programs",
-            "level": "doctorate"
-          },
-          {
-            "name": "MBA Executive",
-            "level": "master"
-          },
-          {
-            "name": "MPhil Programs",
-            "level": "mphil"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "fatima-jinnah-women-university-rawalpindi-fjwu",
-    "name": "Fatima Jinnah Women University Rawalpindi (FJWU)",
-    "source_url": "https://www.pakadmissions.com/fatima-jinnah-women-university-rawalpindi-fjwu",
-    "city": "Rawalpindi",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "General",
-    "website": "https://www.fjwu.edu.pk",
-    "admissions": [
-      {
-        "session": "Spring Admission 2027",
-        "deadline": "2027-01-11",
-        "source_url": "https://www.pakadmissions.com/fatima-jinnah-women-university-rawalpindi-fjwu-spring-admission-2027",
-        "groups": [
-          "General",
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Education",
-            "level": "bachelor"
-          },
-          {
-            "name": "PhD Biotechnology",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Communication and Media Studies",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Computer Science",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Economics",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Education",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Environmental Sciences",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Islamic Studies",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Management Sciences",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Mathematics",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Psychology",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Public Management",
-            "level": "doctorate"
-          },
-          {
-            "name": "MS Accounting and Finance",
-            "level": "master"
-          },
-          {
-            "name": "MS Business Administration",
-            "level": "master"
-          },
-          {
-            "name": "MS Data Science",
-            "level": "master"
-          },
-          {
-            "name": "MS Public Policy and Management",
-            "level": "master"
-          },
-          {
-            "name": "MS Software Engineering",
-            "level": "master"
-          },
-          {
-            "name": "MPhil Biotechnology",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Chemistry",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Communication and Media Studies",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Computer Science",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Economics",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Education",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil English Literature",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Environmental Sciences",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil International Relations",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Islamic Studies",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Mathematics",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Physics",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Psychology",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Public Management",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Sociology",
-            "level": "mphil"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "national-university-of-computer-and-emerging-sciences-chiniot-campus-fast-nuces",
-    "name": "National University of Computer and Emerging Sciences Chiniot Campus (FAST NUCES)",
-    "source_url": "https://www.pakadmissions.com/national-university-of-computer-and-emerging-sciences-chiniot-campus-fast-nuces",
-    "city": "Chiniot",
-    "province": "punjab",
-    "sector": "private",
-    "kind": "General",
-    "website": "",
-    "admissions": [
-      {
-        "session": "Spring Admission 2027",
-        "deadline": "2027-01-02",
-        "source_url": "https://www.pakadmissions.com/national-university-of-computer-and-emerging-sciences-chiniot-campus-fast-nuces-spring-admission-2027",
-        "groups": [
-          "General",
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "PhD Computer Science",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Electrical Engineering",
-            "level": "doctorate"
-          },
-          {
-            "name": "MBA 02 year",
-            "level": "master"
-          },
-          {
-            "name": "MS Computer Science",
-            "level": "master"
-          },
-          {
-            "name": "MS Data Science",
-            "level": "master"
-          },
-          {
-            "name": "MSc Electrical Engineering",
-            "level": "master"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "college-of-nursing-dhq-hospital-bahawalnagar-con-dhq-bwn",
-    "name": "College of Nursing, DHQ Hospital, Bahawalnagar (CON-DHQ-BWN)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-bahawalnagar-con-dhq-bwn",
-    "city": "Bahawalnagar",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "",
-    "website": "http://portals.uhs.edu.pk/",
-    "admissions": [
-      {
-        "session": "Admission 2026-2027",
-        "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-bahawalnagar-con-dhq-bwn-admission-2026-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Lady Health Visitor (LHV)",
-            "level": "other"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "slug": "higher-education-commission-hec",
     "name": "Higher Education Commission (HEC)",
     "source_url": "https://www.pakadmissions.com/higher-education-commission-hec",
@@ -359,18 +9,6 @@
     "kind": "",
     "website": "http://hec.gov.pk/",
     "admissions": [
-      {
-        "session": "Law Admission Test (LAT) 2027",
-        "deadline": "2026-12-28",
-        "source_url": "https://www.pakadmissions.com/higher-education-commission-hec-law-admission-test-lat-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Entry test",
-            "level": "other"
-          }
-        ]
-      },
       {
         "session": "NSCT 2027",
         "deadline": "2027-01-15",
@@ -382,2005 +20,16 @@
             "level": "other"
           }
         ]
-      }
-    ]
-  },
-  {
-    "slug": "bakhtawar-cadet-college-for-girls-nawabshah",
-    "name": "Bakhtawar Cadet College for Girls Nawabshah",
-    "source_url": "https://www.pakadmissions.com/bakhtawar-cadet-college-for-girls-nawabshah",
-    "city": "Nawabshah",
-    "province": "sindh",
-    "sector": "private",
-    "kind": "",
-    "website": "",
-    "admissions": [
-      {
-        "session": "Admissions 2026",
-        "deadline": "2027-01-16",
-        "source_url": "https://www.pakadmissions.com/bakhtawar-cadet-college-for-girls-nawabshah-admissions-2026",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Class VIII",
-            "level": "other"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "college-of-nursing-rmu-r-g-h-rawalpindi-benazir-bhutto-hospital-con-rmu-bbh",
-    "name": "College of Nursing, RMU / R.G.H Rawalpindi (Benazir Bhutto Hospital) (CON-RMU-BBH)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-rmu-r-g-h-rawalpindi-benazir-bhutto-hospital-con-rmu-bbh",
-    "city": "Rawalpindi",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "Nursing",
-    "website": "",
-    "admissions": [
-      {
-        "session": "Admissions 2026-27",
-        "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-rmu-rgh-rawalpindi-benazir-bhutto-hospital-con-rmu-bbh-admissions-2026-27",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Nursing Post RN",
-            "level": "bachelor"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "virtual-university-of-pakistan-vu",
-    "name": "Virtual University of Pakistan (VU)",
-    "source_url": "https://www.pakadmissions.com/virtual-university-of-pakistan-vu",
-    "city": "Lahore",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "General",
-    "website": "https://www.vu.edu.pk",
-    "admissions": [
-      {
-        "session": "Spring Admission 2027",
-        "deadline": "2027-02-19",
-        "source_url": "https://www.pakadmissions.com/virtual-university-of-pakistan-vu-spring-admission-2027",
-        "groups": [
-          "General",
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "ADP Biotechnology",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Data Science",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Early Childhood Care and Education",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Economics",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Education",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP English Applied Linguistics",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Human Resource Management",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Mass Communication",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Mathematics",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Operations Management",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Psychology",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Public Administration",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Sociology",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Statistics",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Supply Chain Management",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Zoology",
-            "level": "associate degree"
-          },
-          {
-            "name": "BEd Elementary",
-            "level": "bachelor"
-          },
-          {
-            "name": "BEd Secondary",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Accounting and Finance",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS BEd Hons Early Childhood Care and Education",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS BEd Hons Elementary",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Bioinformatics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Biotechnology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Business Administration",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Business and Information Technology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Commerce",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Economics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS English Applied Linguistics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Islamic Studies",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Mass Communication",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Mathematics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Psychology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Public Administration",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Sociology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Statistics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Zoology",
-            "level": "bachelor"
-          },
-          {
-            "name": "Diploma Accounting",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma Accounting and Finance",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma Applied Psychology",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma Banking and Finance",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma Bioinformatics",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma Business Administration",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma Computer Science",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma English Language Teaching",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma Entrepreneurship and SME Management",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma Finance",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma Human Resource Management",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma Information Technology",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma Linguistics",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma Marketing Management",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma Molecular Biology",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma Public Administration",
-            "level": "diploma"
-          },
-          {
-            "name": "Diploma Television Production",
-            "level": "diploma"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "comsats-university-sahiwal-comsats",
-    "name": "COMSATS University Sahiwal (COMSATS)",
-    "source_url": "https://www.pakadmissions.com/comsats-university-sahiwal-comsats",
-    "city": "Sahiwal",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "General",
-    "website": "https://www.comsats.edu.pk",
-    "admissions": [
-      {
-        "session": "Spring Admission 2027",
-        "deadline": "2027-01-22",
-        "source_url": "https://www.pakadmissions.com/comsats-university-sahiwal-comsats-spring-admission-2027",
-        "groups": [
-          "General",
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Artificial Intelligence",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Business Administration",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Computer Science",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Cyber Security",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Data Science",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Mathematics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Software Engineering",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Statistics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BSc Electrical Engineering",
-            "level": "bachelor"
-          },
-          {
-            "name": "BSc Mechanical Engineering",
-            "level": "bachelor"
-          },
-          {
-            "name": "PhD Computer Science",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Mathematics",
-            "level": "doctorate"
-          },
-          {
-            "name": "MS Business Administration",
-            "level": "master"
-          },
-          {
-            "name": "MS Computer Science",
-            "level": "master"
-          },
-          {
-            "name": "MS Mathematics",
-            "level": "master"
-          },
-          {
-            "name": "MS Software Engineering",
-            "level": "master"
-          },
-          {
-            "name": "MS Statistics",
-            "level": "master"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "national-university-of-modern-languages-islamabad-numl",
-    "name": "National University of Modern Languages Islamabad (NUML)",
-    "source_url": "https://www.pakadmissions.com/national-university-of-modern-languages-islamabad-numl",
-    "city": "Islamabad",
-    "province": "ict",
-    "sector": "public",
-    "kind": "General",
-    "website": "https://www.numl.edu.pk",
-    "admissions": [
-      {
-        "session": "Spring 2027",
-        "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/national-university-of-modern-languages-islamabad-numl-spring-2027",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Programs",
-            "level": "bachelor"
-          },
-          {
-            "name": "Diploma Functional Courses",
-            "level": "diploma"
-          },
-          {
-            "name": "PhD Programs",
-            "level": "doctorate"
-          },
-          {
-            "name": "MS Programs",
-            "level": "master"
-          },
-          {
-            "name": "MPhil Programs",
-            "level": "mphil"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "college-of-nursing-dhq-hospital-chakwal-con-dhq-ckw",
-    "name": "College of Nursing, DHQ Hospital, Chakwal (CON-DHQ-CKW)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-chakwal-con-dhq-ckw",
-    "city": "Chakwal",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "",
-    "website": "http://portals.uhs.edu.pk/",
-    "admissions": [
-      {
-        "session": "Admissions 2026-2027",
-        "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-chakwal-con-dhq-ckw-admissions-2026-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Lady Health Visitor (LHV)",
-            "level": "other"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "kmu-institute-of-health-sciences-nowshera",
-    "name": "KMU Institute of Health Sciences Nowshera",
-    "source_url": "https://www.pakadmissions.com/kmu-institute-of-health-sciences-nowshera",
-    "city": "Nowshera",
-    "province": "kpk",
-    "sector": "public",
-    "kind": "",
-    "website": "",
-    "admissions": [
-      {
-        "session": "AHS Admission 2027",
-        "deadline": "2026-12-23",
-        "source_url": "https://www.pakadmissions.com/kmu-institute-of-health-sciences-nowshera-ahs-admission-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Allied Health Sciences Programs",
-            "level": "other"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "college-of-nursing-kemu-mayo-hospital-lahore-con-kemu",
-    "name": "College of Nursing, KEMU / Mayo Hospital, Lahore (CON-KEMU)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-kemu-mayo-hospital-lahore-con-kemu",
-    "city": "Lahore",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "Nursing",
-    "website": "",
-    "admissions": [
-      {
-        "session": "Admissions 2026-27",
-        "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-kemu-mayo-hospital-lahore-con-kemu-admissions-2026-27",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Nursing Post RN",
-            "level": "bachelor"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "comsats-university-attock-comsats",
-    "name": "COMSATS University Attock (COMSATS)",
-    "source_url": "https://www.pakadmissions.com/comsats-university-attock-comsats",
-    "city": "Attock",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "General",
-    "website": "https://www.comsats.edu.pk",
-    "admissions": [
-      {
-        "session": "Spring Admission 2027",
-        "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/comsats-university-attock-comsats-spring-admission-2027",
-        "groups": [
-          "Arts and Humanities",
-          "General",
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Business Administration",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Computer Science",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Economics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS English",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Mathematics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Software Engineering",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Statistics",
-            "level": "bachelor"
-          },
-          {
-            "name": "PhD Computer Science",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Management Sciences",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Mathematics",
-            "level": "doctorate"
-          },
-          {
-            "name": "MS Business Administration",
-            "level": "master"
-          },
-          {
-            "name": "MS Computer Science",
-            "level": "master"
-          },
-          {
-            "name": "MS Mathematics",
-            "level": "master"
-          },
-          {
-            "name": "MS Software Engineering",
-            "level": "master"
-          },
-          {
-            "name": "MS Statistics",
-            "level": "master"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "nims-medical-complex-abbottabad",
-    "name": "NIMS Medical Complex Abbottabad",
-    "source_url": "https://www.pakadmissions.com/nims-medical-complex-abbottabad",
-    "city": "Abbottabad",
-    "province": "kpk",
-    "sector": "private",
-    "kind": "Medical",
-    "website": "",
-    "admissions": [
-      {
-        "session": "Admissions Fall 2026",
-        "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/nims-medical-complex-abbottabad-admissions-fall-2026",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Nursing",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Radiology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BSc Post RN",
-            "level": "bachelor"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "comsats-university-wah-comsats",
-    "name": "COMSATS University Wah (COMSATS)",
-    "source_url": "https://www.pakadmissions.com/comsats-university-wah-comsats",
-    "city": "Wah",
-    "province": "kpk",
-    "sector": "public",
-    "kind": "General",
-    "website": "https://www.comsats.edu.pk",
-    "admissions": [
-      {
-        "session": "Spring Admission 2027",
-        "deadline": "2027-01-11",
-        "source_url": "https://www.pakadmissions.com/comsats-university-wah-comsats-spring-admission-2027",
-        "groups": [
-          "General",
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Accounting and Finance",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Business Administration",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Chemical Engineering",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Computer Science",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Mathematics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Software Engineering",
-            "level": "bachelor"
-          },
-          {
-            "name": "BSc Electrical Engineering",
-            "level": "bachelor"
-          },
-          {
-            "name": "BSc Mechanical Engineering",
-            "level": "bachelor"
-          },
-          {
-            "name": "PhD Business Administration",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Chemical Engineering",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Computer Science",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Electrical Engineering",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Management Sciences",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Mathematics",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Mechanical Engineering",
-            "level": "doctorate"
-          },
-          {
-            "name": "MS Business Administration",
-            "level": "master"
-          },
-          {
-            "name": "MS Chemical Engineering",
-            "level": "master"
-          },
-          {
-            "name": "MS Computer Science",
-            "level": "master"
-          },
-          {
-            "name": "MS Mathematics",
-            "level": "master"
-          },
-          {
-            "name": "MS Mechanical Engineering",
-            "level": "master"
-          },
-          {
-            "name": "MS Software Engineering",
-            "level": "master"
-          },
-          {
-            "name": "MSc Electrical Engineering",
-            "level": "master"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "states-institute-of-nursing-and-allied-health-sciences-jhang",
-    "name": "States Institute of Nursing and Allied Health Sciences Jhang",
-    "source_url": "https://www.pakadmissions.com/states-institute-of-nursing-and-allied-health-sciences-jhang",
-    "city": "Jhang",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "General",
-    "website": "",
-    "admissions": [
-      {
-        "session": "Admissions 2026",
-        "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/states-institute-of-nursing-and-allied-health-sciences-jhang-admissions-2026",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "LHV Lady Health Visitor",
-            "level": "associate degree"
-          },
-          {
-            "name": "BS Nursing",
-            "level": "bachelor"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "lahore-university-of-biological-applied-sciences-lahore",
-    "name": "Lahore University of Biological & Applied Sciences, Lahore",
-    "source_url": "https://www.pakadmissions.com/lahore-university-of-biological-applied-sciences-lahore",
-    "city": "Lahore",
-    "province": "punjab",
-    "sector": "private",
-    "kind": "Medical",
-    "website": "",
-    "admissions": [
-      {
-        "session": "Spring Admission 2027",
-        "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/lahore-university-of-biological-amp-applied-sciences-lahore-spring-admission-2027",
-        "groups": [
-          "General",
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Aesthetics and Cosmetology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Anesthesia Technology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Artificial Intelligence",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Biotechnology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Clinical Psychology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Computer Science",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Dental Hygiene",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Forensic Science",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Human Nutrition and Dietetics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Medical Lab Technology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Nursing (Generic)",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Operation Theatre Technology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Radiography and Imaging Technology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Ultrasound and Sonography",
-            "level": "bachelor"
-          },
-          {
-            "name": "MS Physical Therapy",
-            "level": "master"
-          },
-          {
-            "name": "MPhil Biotechnology",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Human Nutrition and Dietetics",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Pharmacy practice",
-            "level": "mphil"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "cadet-college-larkana",
-    "name": "Cadet College Larkana",
-    "source_url": "https://www.pakadmissions.com/cadet-college-larkana",
-    "city": "Larkana",
-    "province": "sindh",
-    "sector": "public",
-    "kind": "",
-    "website": "",
-    "admissions": [
-      {
-        "session": "VII and VIII Admission 2027",
-        "deadline": "2027-01-10",
-        "source_url": "https://www.pakadmissions.com/cadet-college-larkana-vii-and-viii-admission-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "VIII Class",
-            "level": "other"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "hamdard-university-islamabad-campus-hamdard",
-    "name": "Hamdard University Islamabad Campus (Hamdard)",
-    "source_url": "https://www.pakadmissions.com/hamdard-university-islamabad-campus-hamdard",
-    "city": "Islamabad",
-    "province": "ict",
-    "sector": "private",
-    "kind": "General",
-    "website": "https://www.hamdard.edu.pk",
-    "admissions": [
-      {
-        "session": "Spring Admission 2027",
-        "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/hamdard-university-islamabad-campus-hamdard-spring-admission-2027",
-        "groups": [
-          "Arts and Humanities",
-          "General",
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "ADP Accounting and Finance",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Cloud Applications Development and Operations",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Computer Networking",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Digital Forensics and Cyber Security",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Digital Marketing",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Education",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP English",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Psychology",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Robotics and Intelligent Systems",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Web Designing and Development",
-            "level": "associate degree"
-          },
-          {
-            "name": "Bachelor of Computer Arts",
-            "level": "bachelor"
-          },
-          {
-            "name": "BBA 2 Years",
-            "level": "bachelor"
-          },
-          {
-            "name": "BEd 1.5 Years",
-            "level": "bachelor"
-          },
-          {
-            "name": "BEd 2.5 Years",
-            "level": "bachelor"
-          },
-          {
-            "name": "BEd 4 Years Hons",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Accounting and Finance",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Accounting and Finance (2 Years for CAF)",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Cloud Applications Development and Operations",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Digital Forensics and Cyber Security",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Digital Marketing",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Digital Systems and Web Technology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS English",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Human Nutrition and Dietetics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Psychology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Robotics and Intelligent Systems",
-            "level": "bachelor"
-          },
-          {
-            "name": "Doctor of Physical Therapy",
-            "level": "bachelor"
-          },
-          {
-            "name": "LLB 4 Years",
-            "level": "bachelor"
-          },
-          {
-            "name": "MBA Business Graduates",
-            "level": "master"
-          },
-          {
-            "name": "MBA Non-Business Graduates",
-            "level": "master"
-          },
-          {
-            "name": "MS Computer Science",
-            "level": "master"
-          },
-          {
-            "name": "MS Management Sciences",
-            "level": "master"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "college-of-nursing-dhq-hospital-sahiwal-con-dhq-swl",
-    "name": "College of Nursing, DHQ Hospital, Sahiwal (CON-DHQ-SWL)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-sahiwal-con-dhq-swl",
-    "city": "Sahiwal",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "",
-    "website": "http://portals.uhs.edu.pk/",
-    "admissions": [
-      {
-        "session": "Admission 2026-2027",
-        "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-sahiwal-con-dhq-swl-admission-2026-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Lady Health Visitor (LHV)",
-            "level": "other"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "university-of-southern-punjab-usp",
-    "name": "University of Southern Punjab (USP)",
-    "source_url": "https://www.pakadmissions.com/university-of-southern-punjab-usp",
-    "city": "Multan",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "",
-    "website": "https://www.usp.edu.pk",
-    "admissions": [
-      {
-        "session": "Spring Admission 2027",
-        "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/university-of-southern-punjab-usp-spring-admission-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Allied Health Sciences Programs",
-            "level": "other"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "join-pak-army-online-apply-for-registration",
-    "name": "Join Pak Army - Online Apply for Registration",
-    "source_url": "https://www.pakadmissions.com/join-pak-army-online-apply-for-registration",
-    "city": "Forces",
-    "province": "forces",
-    "sector": "public",
-    "kind": "",
-    "website": "https://joinpakarmy.gov.pk",
-    "admissions": [
-      {
-        "session": "39th Technical Cadet Course 2027",
-        "deadline": "2027-01-31",
-        "source_url": "https://www.pakadmissions.com/join-pak-army-online-apply-for-registration-39th-technical-cadet-course-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Commission",
-            "level": "other"
-          }
-        ]
       },
       {
-        "session": "Lady Cadet Course 29 2027",
-        "deadline": "2027-01-06",
-        "source_url": "https://www.pakadmissions.com/join-pak-army-online-apply-for-registration-lady-cadet-course-29-2027",
+        "session": "Law Admission Test (LAT) 2027",
+        "deadline": "2026-12-28",
+        "source_url": "https://www.pakadmissions.com/higher-education-commission-hec-law-admission-test-lat-2027",
         "groups": [],
         "programs": [
           {
-            "name": "Commission",
+            "name": "Entry test",
             "level": "other"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "college-of-nursing-fjmu-sir-ganga-ram-hospital-lahore-con-fjmu-sgrh",
-    "name": "College of Nursing, FJMU / Sir Ganga Ram Hospital, Lahore (CON-FJMU-SGRH)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-fjmu-sir-ganga-ram-hospital-lahore-con-fjmu-sgrh",
-    "city": "Lahore",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "Nursing",
-    "website": "https://www.uhs.edu.pk/",
-    "admissions": [
-      {
-        "session": "Admission 2026-2027",
-        "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-fjmu-sir-ganga-ram-hospital-lahore-con-fjmu-sgrh-admission-2026-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Lady Health Visitor (LHV)",
-            "level": "other"
-          }
-        ]
-      },
-      {
-        "session": "Admissions 2026-27",
-        "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-fjmu-sir-ganga-ram-hospital-lahore-con-fjmu-sgrh-admissions-2026-27",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Nursing Post RN",
-            "level": "bachelor"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "zia-ud-din-university-zdu",
-    "name": "Zia-ud-Din University (ZDU)",
-    "source_url": "https://www.pakadmissions.com/zia-ud-din-university-zdu",
-    "city": "Karachi",
-    "province": "sindh",
-    "sector": "private",
-    "kind": "",
-    "website": "https://www.zu.edu.pk",
-    "admissions": [
-      {
-        "session": "Postgraduate Admissions 2027",
-        "deadline": "2026-12-26",
-        "source_url": "https://www.pakadmissions.com/zia-ud-din-university-zdu-postgraduate-admissions-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Post Graduate Program",
-            "level": "other"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "university-of-health-sciences-uhs",
-    "name": "University of Health Sciences (UHS)",
-    "source_url": "https://www.pakadmissions.com/university-of-health-sciences-uhs",
-    "city": "Lahore",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "",
-    "website": "https://www.uhs.edu.pk/",
-    "admissions": [
-      {
-        "session": "BDS Admissions 2027",
-        "deadline": "2026-12-30",
-        "source_url": "https://www.pakadmissions.com/university-of-health-sciences-uhs-bds-admissions-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "BDS",
-            "level": "other"
-          }
-        ]
-      },
-      {
-        "session": "MBBS BDS Admissions 2026",
-        "deadline": "2026-12-30",
-        "source_url": "https://www.pakadmissions.com/university-of-health-sciences-uhs-mbbs-bds-admissions-2026",
-        "groups": [],
-        "programs": [
-          {
-            "name": "MBBS and BDS",
-            "level": "other"
-          }
-        ]
-      },
-      {
-        "session": "Private MBBS BDS Admissions 2026",
-        "deadline": "2027-01-01",
-        "source_url": "https://www.pakadmissions.com/university-of-health-sciences-uhs-private-mbbs-bds-admissions-2026",
-        "groups": [],
-        "programs": [
-          {
-            "name": "MBBS and BDS",
-            "level": "other"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "college-of-nursing-ksmc-allama-iqbal-memorial-hospital-sialkot-con-ksmc",
-    "name": "College of Nursing, KSMC/Allama Iqbal Memorial Hospital, Sialkot (CON-KSMC)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-ksmc-allama-iqbal-memorial-hospital-sialkot-con-ksmc",
-    "city": "Sialkot",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "Nursing",
-    "website": "https://www.uhs.edu.pk/",
-    "admissions": [
-      {
-        "session": "Admissions 2026-27",
-        "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-ksmcallama-iqbal-memorial-hospital-sialkot-con-ksmc-admissions-2026-27",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Nursing Post RN",
-            "level": "bachelor"
-          }
-        ]
-      },
-      {
-        "session": "Admission 2026-2027",
-        "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-ksmcallama-iqbal-memorial-hospital-sialkot-con-ksmc-admission-2026-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Lady Health Visitor (LHV)",
-            "level": "other"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "superior-university-lahore",
-    "name": "Superior University, Lahore",
-    "source_url": "https://www.pakadmissions.com/superior-university-lahore",
-    "city": "Lahore",
-    "province": "punjab",
-    "sector": "private",
-    "kind": "General",
-    "website": "https://www.superior.edu.pk/",
-    "admissions": [
-      {
-        "session": "MSN Admissions 2027",
-        "deadline": "2027-01-10",
-        "source_url": "https://www.pakadmissions.com/superior-university-lahore-msn-admissions-2027",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "MS Nursing",
-            "level": "master"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "comsats-university-vehari-comsats",
-    "name": "COMSATS University Vehari (COMSATS)",
-    "source_url": "https://www.pakadmissions.com/comsats-university-vehari-comsats",
-    "city": "Vehari",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "General",
-    "website": "https://www.comsats.edu.pk",
-    "admissions": [
-      {
-        "session": "Spring Admission 2027",
-        "deadline": "2027-01-22",
-        "source_url": "https://www.pakadmissions.com/comsats-university-vehari-comsats-spring-admission-2027",
-        "groups": [
-          "Arts and Humanities",
-          "General",
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Agricultural Sciences",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Biosciences",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Business Administration",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Computer Science",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Economics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS English",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Environmental Sciences",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Mathematics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Software Engineering",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Statistics",
-            "level": "bachelor"
-          },
-          {
-            "name": "PhD Biosciences",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Computer Science",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Environmental Sciences",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Mathematics",
-            "level": "doctorate"
-          },
-          {
-            "name": "MS Agricultural Sciences",
-            "level": "master"
-          },
-          {
-            "name": "MS Biosciences",
-            "level": "master"
-          },
-          {
-            "name": "MS Business Administration",
-            "level": "master"
-          },
-          {
-            "name": "MS Computer Science",
-            "level": "master"
-          },
-          {
-            "name": "MS Environmental Sciences",
-            "level": "master"
-          },
-          {
-            "name": "MS Mathematics",
-            "level": "master"
-          },
-          {
-            "name": "MS Software Engineering",
-            "level": "master"
-          },
-          {
-            "name": "MS Statistics",
-            "level": "master"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "comsats-university-lahore-comsats",
-    "name": "COMSATS University Lahore (COMSATS)",
-    "source_url": "https://www.pakadmissions.com/comsats-university-lahore-comsats",
-    "city": "Lahore",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "General",
-    "website": "https://www.comsats.edu.pk",
-    "admissions": [
-      {
-        "session": "Spring Admission 2027",
-        "deadline": "2027-01-04",
-        "source_url": "https://www.pakadmissions.com/comsats-university-lahore-comsats-spring-admission-2027",
-        "groups": [
-          "General",
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Accounting and Finance",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Artificial Intelligence",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Business Administration",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Chemical Engineering",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Computer Science",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Cyber Security",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Data Science",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Mathematics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Psychology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Software Engineering",
-            "level": "bachelor"
-          },
-          {
-            "name": "BSc Electrical Engineering",
-            "level": "bachelor"
-          },
-          {
-            "name": "BSc Mechanical Engineering",
-            "level": "bachelor"
-          },
-          {
-            "name": "PhD Business Administration",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Computer Science",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Electrical Engineering",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Management Sciences",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Mechanical Engineering",
-            "level": "doctorate"
-          },
-          {
-            "name": "MS Artificial Intelligence",
-            "level": "master"
-          },
-          {
-            "name": "MS Business Administration",
-            "level": "master"
-          },
-          {
-            "name": "MS Chemical Engineering",
-            "level": "master"
-          },
-          {
-            "name": "MS Computer Science",
-            "level": "master"
-          },
-          {
-            "name": "MS Cyber Security",
-            "level": "master"
-          },
-          {
-            "name": "MS Data Science",
-            "level": "master"
-          },
-          {
-            "name": "MS Mathematics",
-            "level": "master"
-          },
-          {
-            "name": "MS Mechanical Engineering",
-            "level": "master"
-          },
-          {
-            "name": "MS Project Management",
-            "level": "master"
-          },
-          {
-            "name": "MS Software Engineering",
-            "level": "master"
-          },
-          {
-            "name": "MSc Electrical Engineering",
-            "level": "master"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "my-university-islamabad-myu",
-    "name": "MY University Islamabad (MYU)",
-    "source_url": "https://www.pakadmissions.com/my-university-islamabad-myu",
-    "city": "Islamabad",
-    "province": "ict",
-    "sector": "private",
-    "kind": "General",
-    "website": "https://myu.edu.pk/",
-    "admissions": [
-      {
-        "session": "Fall Admissions 2026",
-        "deadline": "2026-12-26",
-        "source_url": "https://www.pakadmissions.com/my-university-islamabad-myu-fall-admissions-2026",
-        "groups": [
-          "Arts and Humanities",
-          "General",
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Anesthesia Technology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Artificial Intelligence",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Clinical Psychology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Computer Sciences",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Cyber Security",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Dental Technology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS English",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Gynecological Care Technology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS International Relations",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Medical Lab Technology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Psychology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Radiography and Imaging Technology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Software Engineering",
-            "level": "bachelor"
-          },
-          {
-            "name": "BSc Civil Engineering",
-            "level": "bachelor"
-          },
-          {
-            "name": "Doctor of Pharmacy",
-            "level": "bachelor"
-          },
-          {
-            "name": "DPT Physical Therapy",
-            "level": "bachelor"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "pir-mehr-ali-shah-arid-agriculture-university-pmas-aaur",
-    "name": "Pir Mehr Ali Shah Arid Agriculture University (PMAS-AAUR)",
-    "source_url": "https://www.pakadmissions.com/pir-mehr-ali-shah-arid-agriculture-university-pmas-aaur",
-    "city": "Rawalpindi",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "General",
-    "website": "https://www.uaar.edu.pk",
-    "admissions": [
-      {
-        "session": "Spring admissions 2027",
-        "deadline": "2027-01-07",
-        "source_url": "https://www.pakadmissions.com/pir-mehr-ali-shah-arid-agriculture-university-pmas-aaur-spring-admissions-2027",
-        "groups": [
-          "General",
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "PhD Agricultural Economics",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Agricultural Engineering",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Agronomy",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Animal Breeding and Genetics",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Computer Science",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Economics",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Entomology",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Food Technology",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Horticulture",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Livestock Management",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Management Sciences",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Plant Breeding and Genetics",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Plant Pathology",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Remote Sensing and GIS",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Soil Science",
-            "level": "doctorate"
-          },
-          {
-            "name": "MBA Evening",
-            "level": "master"
-          },
-          {
-            "name": "MS Management Sciences",
-            "level": "master"
-          },
-          {
-            "name": "MSc Hons Agricultural Economics",
-            "level": "master"
-          },
-          {
-            "name": "MSc Hons Agricultural Engineering",
-            "level": "master"
-          },
-          {
-            "name": "MSc Hons Agriculture Agronomy",
-            "level": "master"
-          },
-          {
-            "name": "MSc Hons Agriculture Entomology",
-            "level": "master"
-          },
-          {
-            "name": "MSc Hons Agriculture Horticulture",
-            "level": "master"
-          },
-          {
-            "name": "MSc Hons Agriculture Plant Breeding and Genetics",
-            "level": "master"
-          },
-          {
-            "name": "MSc Hons Agriculture Plant Pathology",
-            "level": "master"
-          },
-          {
-            "name": "MSc Hons Agriculture Soil Science",
-            "level": "master"
-          },
-          {
-            "name": "MSc Hons Energy Systems Engineering",
-            "level": "master"
-          },
-          {
-            "name": "MSc Hons Environmental Engineering and Management",
-            "level": "master"
-          },
-          {
-            "name": "MSc Hons Medical Entomology",
-            "level": "master"
-          },
-          {
-            "name": "MSc Hons Precision Agriculture",
-            "level": "master"
-          },
-          {
-            "name": "MSc Hons Water Resources Engineering and Management",
-            "level": "master"
-          },
-          {
-            "name": "MPhil Animal Breeding and Genetics",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Anthropology",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Economics",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Livestock Management",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Veterinary Microbiology",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Veterinary Parasitology",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Veterinary Pathology",
-            "level": "mphil"
-          },
-          {
-            "name": "MPhil Veterinary Surgery",
-            "level": "mphil"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "islamabad-medical-dental-college-imdc",
-    "name": "Islamabad Medical & Dental College (IMDC)",
-    "source_url": "https://www.pakadmissions.com/islamabad-medical-dental-college-imdc",
-    "city": "Islamabad",
-    "province": "ict",
-    "sector": "private",
-    "kind": "Medical",
-    "website": "",
-    "admissions": [
-      {
-        "session": "AHS Admission 2026",
-        "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/islamabad-medical-amp-dental-college-imdc-ahs-admission-2026",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Medical Lab Technology",
-            "level": "bachelor"
-          },
-          {
-            "name": "Doctor of Physical Therapy",
-            "level": "bachelor"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "foundation-university-islamabad-fui",
-    "name": "Foundation University Islamabad (FUI)",
-    "source_url": "https://www.pakadmissions.com/foundation-university-islamabad-fui",
-    "city": "Islamabad",
-    "province": "ict",
-    "sector": "private",
-    "kind": "General",
-    "website": "https://www.fui.edu.pk",
-    "admissions": [
-      {
-        "session": "Spring Admission 2027",
-        "deadline": "2027-01-21",
-        "source_url": "https://www.pakadmissions.com/foundation-university-islamabad-fui-spring-admission-2027",
-        "groups": [
-          "General",
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Dental Technology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Human Nutrition and Dietetics",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Medical Imaging Technology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Medical Laboratory Technology",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Optometry",
-            "level": "bachelor"
-          },
-          {
-            "name": "BS Surgical Technology",
-            "level": "bachelor"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "college-of-nursing-dhq-hospital-attock-con-dhq-atk",
-    "name": "College of Nursing, DHQ Hospital, Attock (CON-DHQ-ATK)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-attock-con-dhq-atk",
-    "city": "Attock",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "",
-    "website": "http://portals.uhs.edu.pk/",
-    "admissions": [
-      {
-        "session": "Admissions 2026-2027",
-        "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-attock-con-dhq-atk-admissions-2026-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Lady Health Visitor (LHV)",
-            "level": "other"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "college-of-nursing-nmu-nishtar-hospital-multan-con-nmu",
-    "name": "College of Nursing, NMU / Nishtar Hospital, Multan (CON-NMU)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-nmu-nishtar-hospital-multan-con-nmu",
-    "city": "Multan",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "Nursing",
-    "website": "https://www.uhs.edu.pk/",
-    "admissions": [
-      {
-        "session": "Admissions 2026-2027",
-        "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-nmu-nishtar-hospital-multan-con-nmu-admissions-2026-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Lady Health Visitor (LHV)",
-            "level": "other"
-          }
-        ]
-      },
-      {
-        "session": "Admissions 2026-27",
-        "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-nmu-nishtar-hospital-multan-con-nmu-admissions-2026-27",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Nursing Post-RN",
-            "level": "bachelor"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "akhtar-saeed-college-of-pharmacy-rawalpindi",
-    "name": "Akhtar Saeed College of Pharmacy Rawalpindi",
-    "source_url": "https://www.pakadmissions.com/akhtar-saeed-college-of-pharmacy-rawalpindi",
-    "city": "Rawalpindi",
-    "province": "punjab",
-    "sector": "private",
-    "kind": "",
-    "website": "",
-    "admissions": [
-      {
-        "session": "Fall Admission 2026",
-        "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/akhtar-saeed-college-of-pharmacy-rawalpindi-fall-admission-2026",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Pharm D 5 Years Degree Program",
-            "level": "other"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "college-of-nursing-muzaffargarh-con-muz",
-    "name": "College of Nursing, Muzaffargarh (CON-MUZ)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-muzaffargarh-con-muz",
-    "city": "Muzaffargarh",
-    "province": "punjab",
-    "sector": "public",
-    "kind": "Nursing",
-    "website": "",
-    "admissions": [
-      {
-        "session": "Admissions 2026-27",
-        "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-muzaffargarh-con-muz-admissions-2026-27",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Nursing Post RN",
-            "level": "bachelor"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "pak-navy-nursing-college-pnnc-karachi",
-    "name": "Pak Navy Nursing College PNNC Karachi",
-    "source_url": "https://www.pakadmissions.com/pak-navy-nursing-college-pnnc-karachi",
-    "city": "Karachi",
-    "province": "sindh",
-    "sector": "semi govt",
-    "kind": "Nursing",
-    "website": "",
-    "admissions": [
-      {
-        "session": "BSN Admissions 2026",
-        "deadline": "2026-12-23",
-        "source_url": "https://www.pakadmissions.com/pak-navy-nursing-college-pnnc-karachi-bsn-admissions-2026",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Nursing",
-            "level": "bachelor"
           }
         ]
       }
@@ -2534,19 +183,81 @@
     ]
   },
   {
-    "slug": "college-of-nursing-dhq-hospital-jhang-con-dhq-jhg",
-    "name": "College of Nursing, DHQ Hospital, Jhang (CON-DHQ-JHG)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-jhang-con-dhq-jhg",
-    "city": "Jhang",
+    "slug": "university-of-health-sciences-uhs",
+    "name": "University of Health Sciences (UHS)",
+    "source_url": "https://www.pakadmissions.com/university-of-health-sciences-uhs",
+    "city": "Lahore",
     "province": "punjab",
     "sector": "public",
     "kind": "",
-    "website": "http://portals.uhs.edu.pk/",
+    "website": "https://www.uhs.edu.pk/",
     "admissions": [
+      {
+        "session": "BDS Admissions 2027",
+        "deadline": "2026-12-30",
+        "source_url": "https://www.pakadmissions.com/university-of-health-sciences-uhs-bds-admissions-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "BDS",
+            "level": "other"
+          }
+        ]
+      },
+      {
+        "session": "Private MBBS BDS Admissions 2026",
+        "deadline": "2027-01-01",
+        "source_url": "https://www.pakadmissions.com/university-of-health-sciences-uhs-private-mbbs-bds-admissions-2026",
+        "groups": [],
+        "programs": [
+          {
+            "name": "MBBS and BDS",
+            "level": "other"
+          }
+        ]
+      },
+      {
+        "session": "MBBS BDS Admissions 2026",
+        "deadline": "2026-12-30",
+        "source_url": "https://www.pakadmissions.com/university-of-health-sciences-uhs-mbbs-bds-admissions-2026",
+        "groups": [],
+        "programs": [
+          {
+            "name": "MBBS and BDS",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "college-of-nursing-ksmc-allama-iqbal-memorial-hospital-sialkot-con-ksmc",
+    "name": "College of Nursing, KSMC/Allama Iqbal Memorial Hospital, Sialkot (CON-KSMC)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-ksmc-allama-iqbal-memorial-hospital-sialkot-con-ksmc",
+    "city": "Sialkot",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "Nursing",
+    "website": "https://www.uhs.edu.pk/",
+    "admissions": [
+      {
+        "session": "Admissions 2026-27",
+        "deadline": "2027-01-15",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-ksmcallama-iqbal-memorial-hospital-sialkot-con-ksmc-admissions-2026-27",
+        "groups": [
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Nursing Post RN",
+            "level": "bachelor"
+          }
+        ]
+      },
       {
         "session": "Admission 2026-2027",
         "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-jhang-con-dhq-jhg-admission-2026-2027",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-ksmcallama-iqbal-memorial-hospital-sialkot-con-ksmc-admission-2026-2027",
         "groups": [],
         "programs": [
           {
@@ -2558,19 +269,45 @@
     ]
   },
   {
-    "slug": "college-of-nursing-dhq-hospital-okara-con-dhq-okr",
-    "name": "College of Nursing, DHQ Hospital, Okara (CON-DHQ-OKR)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-okara-con-dhq-okr",
-    "city": "Okara",
+    "slug": "superior-university-lahore",
+    "name": "Superior University, Lahore",
+    "source_url": "https://www.pakadmissions.com/superior-university-lahore",
+    "city": "Lahore",
+    "province": "punjab",
+    "sector": "private",
+    "kind": "General",
+    "website": "https://www.superior.edu.pk/",
+    "admissions": [
+      {
+        "session": "MSN Admissions 2027",
+        "deadline": "2027-01-10",
+        "source_url": "https://www.pakadmissions.com/superior-university-lahore-msn-admissions-2027",
+        "groups": [
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "MS Nursing",
+            "level": "master"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "college-of-nursing-dgmc-dhq-dera-ghazi-khan-con-dgmc",
+    "name": "College of Nursing, DGMC / DHQ, Dera Ghazi Khan (CON-DGMC)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-dgmc-dhq-dera-ghazi-khan-con-dgmc",
+    "city": "Dera Ghazi Khan",
     "province": "punjab",
     "sector": "public",
-    "kind": "",
-    "website": "http://portals.uhs.edu.pk/",
+    "kind": "Nursing",
+    "website": "https://www.uhs.edu.pk/",
     "admissions": [
       {
         "session": "Admission 2026-2027",
         "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-okara-con-dhq-okr-admission-2026-2027",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-dgmc-dhq-dera-ghazi-khan-con-dgmc-admission-2026-2027",
         "groups": [],
         "programs": [
           {
@@ -2578,28 +315,18 @@
             "level": "other"
           }
         ]
-      }
-    ]
-  },
-  {
-    "slug": "national-university-of-technology-islamabad-nutech",
-    "name": "National University of Technology Islamabad (NUTECH)",
-    "source_url": "https://www.pakadmissions.com/national-university-of-technology-islamabad-nutech",
-    "city": "Islamabad",
-    "province": "ict",
-    "sector": "public",
-    "kind": "",
-    "website": "https://www.nutech.edu.pk",
-    "admissions": [
+      },
       {
-        "session": "NUET-I Entry Test Fall 2027",
-        "deadline": "2026-12-25",
-        "source_url": "https://www.pakadmissions.com/national-university-of-technology-islamabad-nutech-nuet-i-entry-test-fall-2027",
-        "groups": [],
+        "session": "Admissions 2026-27",
+        "deadline": "2027-01-15",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-dgmc-dhq-dera-ghazi-khan-con-dgmc-admissions-2026-27",
+        "groups": [
+          "General / Other"
+        ],
         "programs": [
           {
-            "name": "Entry test",
-            "level": "other"
+            "name": "BS Nursing Post RN",
+            "level": "bachelor"
           }
         ]
       }
@@ -2738,34 +465,10 @@
     ]
   },
   {
-    "slug": "national-university-of-sciences-technology-islamabad-nust",
-    "name": "National University of Sciences & Technology Islamabad (NUST)",
-    "source_url": "https://www.pakadmissions.com/national-university-of-sciences-technology-islamabad-nust",
-    "city": "Islamabad",
-    "province": "ict",
-    "sector": "public",
-    "kind": "",
-    "website": "http://www.nust.edu.pk",
-    "admissions": [
-      {
-        "session": "NUST NET Schedule 2027",
-        "deadline": "2027-07-01",
-        "source_url": "https://www.pakadmissions.com/national-university-of-sciences-technology-islamabad-nust-nust-net-schedule-2027",
-        "groups": [],
-        "programs": [
-          {
-            "name": "Entry test",
-            "level": "other"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "college-of-nursing-rmu-holy-family-hospital-rawalpindi-con-rmu-hfh",
-    "name": "College of Nursing, RMU / Holy Family Hospital, Rawalpindi (CON-RMU-HFH)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-rmu-holy-family-hospital-rawalpindi-con-rmu-hfh",
-    "city": "Rawalpindi",
+    "slug": "college-of-nursing-muzaffargarh-con-muz",
+    "name": "College of Nursing, Muzaffargarh (CON-MUZ)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-muzaffargarh-con-muz",
+    "city": "Muzaffargarh",
     "province": "punjab",
     "sector": "public",
     "kind": "Nursing",
@@ -2774,7 +477,7 @@
       {
         "session": "Admissions 2026-27",
         "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-rmu-holy-family-hospital-rawalpindi-con-rmu-hfh-admissions-2026-27",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-muzaffargarh-con-muz-admissions-2026-27",
         "groups": [
           "General / Other"
         ],
@@ -2788,45 +491,19 @@
     ]
   },
   {
-    "slug": "college-of-nursing-szmc-sheikh-zayed-hospital-rahim-yar-khan-con-szmc",
-    "name": "College of Nursing, SZMC / Sheikh Zayed Hospital, Rahim Yar Khan (CON-SZMC)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-szmc-sheikh-zayed-hospital-rahim-yar-khan-con-szmc",
-    "city": "Rahim Yar Khan",
-    "province": "punjab",
-    "sector": "public",
+    "slug": "pak-navy-nursing-college-pnnc-karachi",
+    "name": "Pak Navy Nursing College PNNC Karachi",
+    "source_url": "https://www.pakadmissions.com/pak-navy-nursing-college-pnnc-karachi",
+    "city": "Karachi",
+    "province": "sindh",
+    "sector": "semi govt",
     "kind": "Nursing",
     "website": "",
     "admissions": [
       {
-        "session": "Admissions 2026-27",
-        "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-szmc-sheikh-zayed-hospital-rahim-yar-khan-con-szmc-admissions-2026-27",
-        "groups": [
-          "General / Other"
-        ],
-        "programs": [
-          {
-            "name": "BS Nursing Post-RN",
-            "level": "bachelor"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "rashid-latif-nursing-college-lahore",
-    "name": "Rashid Latif Nursing College Lahore",
-    "source_url": "https://www.pakadmissions.com/rashid-latif-nursing-college-lahore",
-    "city": "Lahore",
-    "province": "punjab",
-    "sector": "private",
-    "kind": "Nursing",
-    "website": "www.rlmc.edu.pk/rlnc/",
-    "admissions": [
-      {
-        "session": "BSN Admissions 2027",
-        "deadline": "2027-01-31",
-        "source_url": "https://www.pakadmissions.com/rashid-latif-nursing-college-lahore-bsn-admissions-2027",
+        "session": "BSN Admissions 2026",
+        "deadline": "2026-12-23",
+        "source_url": "https://www.pakadmissions.com/pak-navy-nursing-college-pnnc-karachi-bsn-admissions-2026",
         "groups": [
           "General / Other"
         ],
@@ -2834,6 +511,268 @@
           {
             "name": "BS Nursing",
             "level": "bachelor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "college-of-nursing-dhq-hospital-bahawalnagar-con-dhq-bwn",
+    "name": "College of Nursing, DHQ Hospital, Bahawalnagar (CON-DHQ-BWN)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-bahawalnagar-con-dhq-bwn",
+    "city": "Bahawalnagar",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "",
+    "website": "http://portals.uhs.edu.pk/",
+    "admissions": [
+      {
+        "session": "Admission 2026-2027",
+        "deadline": "2026-12-31",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-bahawalnagar-con-dhq-bwn-admission-2026-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Lady Health Visitor (LHV)",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "college-of-nursing-fjmu-sir-ganga-ram-hospital-lahore-con-fjmu-sgrh",
+    "name": "College of Nursing, FJMU / Sir Ganga Ram Hospital, Lahore (CON-FJMU-SGRH)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-fjmu-sir-ganga-ram-hospital-lahore-con-fjmu-sgrh",
+    "city": "Lahore",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "Nursing",
+    "website": "https://www.uhs.edu.pk/",
+    "admissions": [
+      {
+        "session": "Admissions 2026-27",
+        "deadline": "2027-01-15",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-fjmu-sir-ganga-ram-hospital-lahore-con-fjmu-sgrh-admissions-2026-27",
+        "groups": [
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Nursing Post RN",
+            "level": "bachelor"
+          }
+        ]
+      },
+      {
+        "session": "Admission 2026-2027",
+        "deadline": "2026-12-31",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-fjmu-sir-ganga-ram-hospital-lahore-con-fjmu-sgrh-admission-2026-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Lady Health Visitor (LHV)",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "jinnah-university-for-women-karachi-juw",
+    "name": "Jinnah University for Women Karachi (JUW)",
+    "source_url": "https://www.pakadmissions.com/jinnah-university-for-women-karachi-juw",
+    "city": "Karachi",
+    "province": "sindh",
+    "sector": "private",
+    "kind": "General",
+    "website": "https://www.juw.edu.pk",
+    "admissions": [
+      {
+        "session": "Spring Admission 2027",
+        "deadline": "2026-12-31",
+        "source_url": "https://www.pakadmissions.com/jinnah-university-for-women-karachi-juw-spring-admission-2027",
+        "groups": [
+          "Arts and Humanities",
+          "General",
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "ADP Accounting",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Banking",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Economics and Finance",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP English",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP International Relations",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Mathematics",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Media Studies",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Psychology",
+            "level": "associate degree"
+          },
+          {
+            "name": "BS Artificial Intelligence",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Biology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Biotechnology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Computer Science",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Data Science",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Food Science and Technology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Mathematics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Molecular Biology",
+            "level": "bachelor"
+          },
+          {
+            "name": "Doctor of Pharmacy PharmD",
+            "level": "bachelor"
+          },
+          {
+            "name": "Doctor of Physical Therapy",
+            "level": "bachelor"
+          },
+          {
+            "name": "PhD Biotechnology",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Business Administration",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Chemistry",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Economics",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Education",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Food Science and Technology",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Human Nutrition and Dietetics",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Microbiology",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Software Engineering",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Zoology",
+            "level": "doctorate"
+          },
+          {
+            "name": "MBA 1.5 Years",
+            "level": "master"
+          },
+          {
+            "name": "MBA 2 Years",
+            "level": "master"
+          },
+          {
+            "name": "MBA Health and Management Sciences",
+            "level": "master"
+          },
+          {
+            "name": "MPhil Biotechnology",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Business Administration",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Chemistry",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Economics",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Education",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Food Science and Technology",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Human Nutrition and Dietetics",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Microbiology",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Pharmaceutical Chemistry",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Pharmacology",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Pharmacy practice",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Software Engineering",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Zoology",
+            "level": "mphil"
           }
         ]
       }
@@ -2902,10 +841,132 @@
     ]
   },
   {
-    "slug": "college-of-nursing-allama-iqbal-medical-college-jinnah-hospital-lahore-con-aimc-jhl",
-    "name": "College of Nursing, Allama Iqbal Medical College/Jinnah Hospital, Lahore (CON-AIMC-JHL)",
-    "source_url": "https://www.pakadmissions.com/college-of-nursing-allama-iqbal-medical-college-jinnah-hospital-lahore-con-aimc-jhl",
+    "slug": "national-university-of-technology-islamabad-nutech",
+    "name": "National University of Technology Islamabad (NUTECH)",
+    "source_url": "https://www.pakadmissions.com/national-university-of-technology-islamabad-nutech",
+    "city": "Islamabad",
+    "province": "ict",
+    "sector": "public",
+    "kind": "",
+    "website": "https://www.nutech.edu.pk",
+    "admissions": [
+      {
+        "session": "NUET-I Entry Test Fall 2027",
+        "deadline": "2026-12-25",
+        "source_url": "https://www.pakadmissions.com/national-university-of-technology-islamabad-nutech-nuet-i-entry-test-fall-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Entry test",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kmu-institute-of-health-sciences-nowshera",
+    "name": "KMU Institute of Health Sciences Nowshera",
+    "source_url": "https://www.pakadmissions.com/kmu-institute-of-health-sciences-nowshera",
+    "city": "Nowshera",
+    "province": "kpk",
+    "sector": "public",
+    "kind": "",
+    "website": "",
+    "admissions": [
+      {
+        "session": "AHS Admission 2027",
+        "deadline": "2026-12-23",
+        "source_url": "https://www.pakadmissions.com/kmu-institute-of-health-sciences-nowshera-ahs-admission-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Allied Health Sciences Programs",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "college-of-nursing-dhq-hospital-chakwal-con-dhq-ckw",
+    "name": "College of Nursing, DHQ Hospital, Chakwal (CON-DHQ-CKW)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-chakwal-con-dhq-ckw",
+    "city": "Chakwal",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "",
+    "website": "http://portals.uhs.edu.pk/",
+    "admissions": [
+      {
+        "session": "Admissions 2026-2027",
+        "deadline": "2026-12-31",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-chakwal-con-dhq-ckw-admissions-2026-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Lady Health Visitor (LHV)",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "rashid-latif-nursing-college-lahore",
+    "name": "Rashid Latif Nursing College Lahore",
+    "source_url": "https://www.pakadmissions.com/rashid-latif-nursing-college-lahore",
     "city": "Lahore",
+    "province": "punjab",
+    "sector": "private",
+    "kind": "Nursing",
+    "website": "www.rlmc.edu.pk/rlnc/",
+    "admissions": [
+      {
+        "session": "BSN Admissions 2027",
+        "deadline": "2027-01-31",
+        "source_url": "https://www.pakadmissions.com/rashid-latif-nursing-college-lahore-bsn-admissions-2027",
+        "groups": [
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Nursing",
+            "level": "bachelor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "shaheed-benazir-bhutto-university-of-veterinary-animal-sciences-sakrand-sbbuvas",
+    "name": "Shaheed Benazir Bhutto University of Veterinary & Animal Sciences Sakrand (SBBUVAS)",
+    "source_url": "https://www.pakadmissions.com/shaheed-benazir-bhutto-university-of-veterinary-animal-sciences-sakrand-sbbuvas",
+    "city": "Sakrand",
+    "province": "sindh",
+    "sector": "public",
+    "kind": "",
+    "website": "https://www.sbbuvas.edu.pk",
+    "admissions": [
+      {
+        "session": "MPhil Admissions 2027",
+        "deadline": "2027-01-05",
+        "source_url": "https://www.pakadmissions.com/shaheed-benazir-bhutto-university-of-veterinary-animal-sciences-sakrand-sbbuvas-mphil-admissions-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Mphil",
+            "level": "mphil"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "college-of-nursing-rmu-holy-family-hospital-rawalpindi-con-rmu-hfh",
+    "name": "College of Nursing, RMU / Holy Family Hospital, Rawalpindi (CON-RMU-HFH)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-rmu-holy-family-hospital-rawalpindi-con-rmu-hfh",
+    "city": "Rawalpindi",
     "province": "punjab",
     "sector": "public",
     "kind": "Nursing",
@@ -2914,13 +975,39 @@
       {
         "session": "Admissions 2026-27",
         "deadline": "2027-01-15",
-        "source_url": "https://www.pakadmissions.com/college-of-nursing-allama-iqbal-medical-collegejinnah-hospital-lahore-con-aimc-jhl-admissions-2026-27",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-rmu-holy-family-hospital-rawalpindi-con-rmu-hfh-admissions-2026-27",
         "groups": [
           "General / Other"
         ],
         "programs": [
           {
             "name": "BS Nursing Post RN",
+            "level": "bachelor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "college-of-nursing-szmc-sheikh-zayed-hospital-rahim-yar-khan-con-szmc",
+    "name": "College of Nursing, SZMC / Sheikh Zayed Hospital, Rahim Yar Khan (CON-SZMC)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-szmc-sheikh-zayed-hospital-rahim-yar-khan-con-szmc",
+    "city": "Rahim Yar Khan",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "Nursing",
+    "website": "",
+    "admissions": [
+      {
+        "session": "Admissions 2026-27",
+        "deadline": "2027-01-15",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-szmc-sheikh-zayed-hospital-rahim-yar-khan-con-szmc-admissions-2026-27",
+        "groups": [
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Nursing Post-RN",
             "level": "bachelor"
           }
         ]
@@ -3399,6 +1486,116 @@
     ]
   },
   {
+    "slug": "university-of-southern-punjab-usp",
+    "name": "University of Southern Punjab (USP)",
+    "source_url": "https://www.pakadmissions.com/university-of-southern-punjab-usp",
+    "city": "Multan",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "",
+    "website": "https://www.usp.edu.pk",
+    "admissions": [
+      {
+        "session": "Spring Admission 2027",
+        "deadline": "2026-12-31",
+        "source_url": "https://www.pakadmissions.com/university-of-southern-punjab-usp-spring-admission-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Allied Health Sciences Programs",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "join-pak-army-online-apply-for-registration",
+    "name": "Join Pak Army - Online Apply for Registration",
+    "source_url": "https://www.pakadmissions.com/join-pak-army-online-apply-for-registration",
+    "city": "Forces",
+    "province": "forces",
+    "sector": "public",
+    "kind": "",
+    "website": "https://joinpakarmy.gov.pk",
+    "admissions": [
+      {
+        "session": "39th Technical Cadet Course 2027",
+        "deadline": "2027-01-31",
+        "source_url": "https://www.pakadmissions.com/join-pak-army-online-apply-for-registration-39th-technical-cadet-course-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Commission",
+            "level": "other"
+          }
+        ]
+      },
+      {
+        "session": "Lady Cadet Course 29 2027",
+        "deadline": "2027-01-06",
+        "source_url": "https://www.pakadmissions.com/join-pak-army-online-apply-for-registration-lady-cadet-course-29-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Commission",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "college-of-nursing-dhq-hospital-sahiwal-con-dhq-swl",
+    "name": "College of Nursing, DHQ Hospital, Sahiwal (CON-DHQ-SWL)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-sahiwal-con-dhq-swl",
+    "city": "Sahiwal",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "",
+    "website": "http://portals.uhs.edu.pk/",
+    "admissions": [
+      {
+        "session": "Admission 2026-2027",
+        "deadline": "2026-12-31",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-sahiwal-con-dhq-swl-admission-2026-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Lady Health Visitor (LHV)",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "college-of-nursing-allama-iqbal-medical-college-jinnah-hospital-lahore-con-aimc-jhl",
+    "name": "College of Nursing, Allama Iqbal Medical College/Jinnah Hospital, Lahore (CON-AIMC-JHL)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-allama-iqbal-medical-college-jinnah-hospital-lahore-con-aimc-jhl",
+    "city": "Lahore",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "Nursing",
+    "website": "",
+    "admissions": [
+      {
+        "session": "Admissions 2026-27",
+        "deadline": "2027-01-15",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-allama-iqbal-medical-collegejinnah-hospital-lahore-con-aimc-jhl-admissions-2026-27",
+        "groups": [
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Nursing Post RN",
+            "level": "bachelor"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "college-of-nursing-qamc-bahawalpur-victoria-hospital-bahawalpur-con-qamc",
     "name": "College of Nursing, QAMC/Bahawalpur Victoria Hospital, Bahawalpur (CON-QAMC)",
     "source_url": "https://www.pakadmissions.com/college-of-nursing-qamc-bahawalpur-victoria-hospital-bahawalpur-con-qamc",
@@ -3437,6 +1634,1453 @@
     ]
   },
   {
+    "slug": "fatima-jinnah-women-university-rawalpindi-fjwu",
+    "name": "Fatima Jinnah Women University Rawalpindi (FJWU)",
+    "source_url": "https://www.pakadmissions.com/fatima-jinnah-women-university-rawalpindi-fjwu",
+    "city": "Rawalpindi",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "General",
+    "website": "https://www.fjwu.edu.pk",
+    "admissions": [
+      {
+        "session": "Spring Admission 2027",
+        "deadline": "2027-01-11",
+        "source_url": "https://www.pakadmissions.com/fatima-jinnah-women-university-rawalpindi-fjwu-spring-admission-2027",
+        "groups": [
+          "General",
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Education",
+            "level": "bachelor"
+          },
+          {
+            "name": "PhD Biotechnology",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Communication and Media Studies",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Computer Science",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Economics",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Education",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Environmental Sciences",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Islamic Studies",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Management Sciences",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Mathematics",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Psychology",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Public Management",
+            "level": "doctorate"
+          },
+          {
+            "name": "MS Accounting and Finance",
+            "level": "master"
+          },
+          {
+            "name": "MS Business Administration",
+            "level": "master"
+          },
+          {
+            "name": "MS Data Science",
+            "level": "master"
+          },
+          {
+            "name": "MS Public Policy and Management",
+            "level": "master"
+          },
+          {
+            "name": "MS Software Engineering",
+            "level": "master"
+          },
+          {
+            "name": "MPhil Biotechnology",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Chemistry",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Communication and Media Studies",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Computer Science",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Economics",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Education",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil English Literature",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Environmental Sciences",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil International Relations",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Islamic Studies",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Mathematics",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Physics",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Psychology",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Public Management",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Sociology",
+            "level": "mphil"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "national-university-of-computer-and-emerging-sciences-chiniot-campus-fast-nuces",
+    "name": "National University of Computer and Emerging Sciences Chiniot Campus (FAST NUCES)",
+    "source_url": "https://www.pakadmissions.com/national-university-of-computer-and-emerging-sciences-chiniot-campus-fast-nuces",
+    "city": "Chiniot",
+    "province": "punjab",
+    "sector": "private",
+    "kind": "General",
+    "website": "",
+    "admissions": [
+      {
+        "session": "Spring Admission 2027",
+        "deadline": "2027-01-02",
+        "source_url": "https://www.pakadmissions.com/national-university-of-computer-and-emerging-sciences-chiniot-campus-fast-nuces-spring-admission-2027",
+        "groups": [
+          "General",
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "PhD Computer Science",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Electrical Engineering",
+            "level": "doctorate"
+          },
+          {
+            "name": "MBA 02 year",
+            "level": "master"
+          },
+          {
+            "name": "MS Computer Science",
+            "level": "master"
+          },
+          {
+            "name": "MS Data Science",
+            "level": "master"
+          },
+          {
+            "name": "MSc Electrical Engineering",
+            "level": "master"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "college-of-nursing-nmu-nishtar-hospital-multan-con-nmu",
+    "name": "College of Nursing, NMU / Nishtar Hospital, Multan (CON-NMU)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-nmu-nishtar-hospital-multan-con-nmu",
+    "city": "Multan",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "Nursing",
+    "website": "https://www.uhs.edu.pk/",
+    "admissions": [
+      {
+        "session": "Admissions 2026-27",
+        "deadline": "2027-01-15",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-nmu-nishtar-hospital-multan-con-nmu-admissions-2026-27",
+        "groups": [
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Nursing Post-RN",
+            "level": "bachelor"
+          }
+        ]
+      },
+      {
+        "session": "Admissions 2026-2027",
+        "deadline": "2026-12-31",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-nmu-nishtar-hospital-multan-con-nmu-admissions-2026-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Lady Health Visitor (LHV)",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "national-university-of-sciences-technology-islamabad-nust",
+    "name": "National University of Sciences & Technology Islamabad (NUST)",
+    "source_url": "https://www.pakadmissions.com/national-university-of-sciences-technology-islamabad-nust",
+    "city": "Islamabad",
+    "province": "ict",
+    "sector": "public",
+    "kind": "",
+    "website": "http://www.nust.edu.pk",
+    "admissions": [
+      {
+        "session": "NUST NET Schedule 2027",
+        "deadline": "2027-07-01",
+        "source_url": "https://www.pakadmissions.com/national-university-of-sciences-technology-islamabad-nust-nust-net-schedule-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Entry test",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "akhtar-saeed-college-of-pharmacy-rawalpindi",
+    "name": "Akhtar Saeed College of Pharmacy Rawalpindi",
+    "source_url": "https://www.pakadmissions.com/akhtar-saeed-college-of-pharmacy-rawalpindi",
+    "city": "Rawalpindi",
+    "province": "punjab",
+    "sector": "private",
+    "kind": "",
+    "website": "",
+    "admissions": [
+      {
+        "session": "Fall Admission 2026",
+        "deadline": "2026-12-31",
+        "source_url": "https://www.pakadmissions.com/akhtar-saeed-college-of-pharmacy-rawalpindi-fall-admission-2026",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Pharm D 5 Years Degree Program",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "college-of-nursing-dhq-hospital-attock-con-dhq-atk",
+    "name": "College of Nursing, DHQ Hospital, Attock (CON-DHQ-ATK)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-attock-con-dhq-atk",
+    "city": "Attock",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "",
+    "website": "http://portals.uhs.edu.pk/",
+    "admissions": [
+      {
+        "session": "Admissions 2026-2027",
+        "deadline": "2026-12-31",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-attock-con-dhq-atk-admissions-2026-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Lady Health Visitor (LHV)",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "forman-christian-college-fcc",
+    "name": "Forman Christian College (FCC)",
+    "source_url": "https://www.pakadmissions.com/forman-christian-college-fcc",
+    "city": "Lahore",
+    "province": "punjab",
+    "sector": "private",
+    "kind": "General",
+    "website": "https://www.fccollege.edu.pk",
+    "admissions": [
+      {
+        "session": "Spring Admissions 2027",
+        "deadline": "2027-01-15",
+        "source_url": "https://www.pakadmissions.com/forman-christian-college-fcc-spring-admissions-2027",
+        "groups": [
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Programs (26 Majors)",
+            "level": "bachelor"
+          },
+          {
+            "name": "PhD Programs",
+            "level": "doctorate"
+          },
+          {
+            "name": "MBA Executive",
+            "level": "master"
+          },
+          {
+            "name": "MPhil Programs",
+            "level": "mphil"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "virtual-university-of-pakistan-vu",
+    "name": "Virtual University of Pakistan (VU)",
+    "source_url": "https://www.pakadmissions.com/virtual-university-of-pakistan-vu",
+    "city": "Lahore",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "General",
+    "website": "https://www.vu.edu.pk",
+    "admissions": [
+      {
+        "session": "Spring Admission 2027",
+        "deadline": "2027-02-19",
+        "source_url": "https://www.pakadmissions.com/virtual-university-of-pakistan-vu-spring-admission-2027",
+        "groups": [
+          "General",
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "ADP Biotechnology",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Data Science",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Early Childhood Care and Education",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Economics",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Education",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP English Applied Linguistics",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Human Resource Management",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Mass Communication",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Mathematics",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Operations Management",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Psychology",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Public Administration",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Sociology",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Statistics",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Supply Chain Management",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Zoology",
+            "level": "associate degree"
+          },
+          {
+            "name": "BEd Elementary",
+            "level": "bachelor"
+          },
+          {
+            "name": "BEd Secondary",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Accounting and Finance",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS BEd Hons Early Childhood Care and Education",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS BEd Hons Elementary",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Bioinformatics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Biotechnology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Business Administration",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Business and Information Technology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Commerce",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Economics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS English Applied Linguistics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Islamic Studies",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Mass Communication",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Mathematics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Psychology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Public Administration",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Sociology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Statistics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Zoology",
+            "level": "bachelor"
+          },
+          {
+            "name": "Diploma Accounting",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma Accounting and Finance",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma Applied Psychology",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma Banking and Finance",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma Bioinformatics",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma Business Administration",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma Computer Science",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma English Language Teaching",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma Entrepreneurship and SME Management",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma Finance",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma Human Resource Management",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma Information Technology",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma Linguistics",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma Marketing Management",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma Molecular Biology",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma Public Administration",
+            "level": "diploma"
+          },
+          {
+            "name": "Diploma Television Production",
+            "level": "diploma"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "comsats-university-sahiwal-comsats",
+    "name": "COMSATS University Sahiwal (COMSATS)",
+    "source_url": "https://www.pakadmissions.com/comsats-university-sahiwal-comsats",
+    "city": "Sahiwal",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "General",
+    "website": "https://www.comsats.edu.pk",
+    "admissions": [
+      {
+        "session": "Spring Admission 2027",
+        "deadline": "2027-01-22",
+        "source_url": "https://www.pakadmissions.com/comsats-university-sahiwal-comsats-spring-admission-2027",
+        "groups": [
+          "General",
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Artificial Intelligence",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Business Administration",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Computer Science",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Cyber Security",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Data Science",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Mathematics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Software Engineering",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Statistics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BSc Electrical Engineering",
+            "level": "bachelor"
+          },
+          {
+            "name": "BSc Mechanical Engineering",
+            "level": "bachelor"
+          },
+          {
+            "name": "PhD Computer Science",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Mathematics",
+            "level": "doctorate"
+          },
+          {
+            "name": "MS Business Administration",
+            "level": "master"
+          },
+          {
+            "name": "MS Computer Science",
+            "level": "master"
+          },
+          {
+            "name": "MS Mathematics",
+            "level": "master"
+          },
+          {
+            "name": "MS Software Engineering",
+            "level": "master"
+          },
+          {
+            "name": "MS Statistics",
+            "level": "master"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "postgraduate-college-of-nursing-punjab-lahore-pg-con",
+    "name": "Postgraduate College of Nursing Punjab, Lahore (PG-CON)",
+    "source_url": "https://www.pakadmissions.com/postgraduate-college-of-nursing-punjab-lahore-pg-con",
+    "city": "Lahore",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "Nursing",
+    "website": "",
+    "admissions": [
+      {
+        "session": "Admissions 2026-27",
+        "deadline": "2027-01-15",
+        "source_url": "https://www.pakadmissions.com/postgraduate-college-of-nursing-punjab-lahore-pg-con-admissions-2026-27",
+        "groups": [
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Nursing Post RN",
+            "level": "bachelor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "dua-institute-of-nursing-hyderabad",
+    "name": "Dua Institute of Nursing Hyderabad",
+    "source_url": "https://www.pakadmissions.com/dua-institute-of-nursing-hyderabad",
+    "city": "Hyderabad",
+    "province": "sindh",
+    "sector": "private",
+    "kind": "Nursing",
+    "website": "",
+    "admissions": [
+      {
+        "session": "BSN Admission 2026",
+        "deadline": "2026-12-30",
+        "source_url": "https://www.pakadmissions.com/dua-institute-of-nursing-hyderabad-bsn-admission-2026",
+        "groups": [
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Nursing",
+            "level": "bachelor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "college-of-nursing-dhq-hospital-okara-con-dhq-okr",
+    "name": "College of Nursing, DHQ Hospital, Okara (CON-DHQ-OKR)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-okara-con-dhq-okr",
+    "city": "Okara",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "",
+    "website": "http://portals.uhs.edu.pk/",
+    "admissions": [
+      {
+        "session": "Admission 2026-2027",
+        "deadline": "2026-12-31",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-okara-con-dhq-okr-admission-2026-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Lady Health Visitor (LHV)",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "college-of-nursing-dhq-hospital-jhang-con-dhq-jhg",
+    "name": "College of Nursing, DHQ Hospital, Jhang (CON-DHQ-JHG)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-jhang-con-dhq-jhg",
+    "city": "Jhang",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "",
+    "website": "http://portals.uhs.edu.pk/",
+    "admissions": [
+      {
+        "session": "Admission 2026-2027",
+        "deadline": "2026-12-31",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-dhq-hospital-jhang-con-dhq-jhg-admission-2026-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Lady Health Visitor (LHV)",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "national-university-of-modern-languages-islamabad-numl",
+    "name": "National University of Modern Languages Islamabad (NUML)",
+    "source_url": "https://www.pakadmissions.com/national-university-of-modern-languages-islamabad-numl",
+    "city": "Islamabad",
+    "province": "ict",
+    "sector": "public",
+    "kind": "General",
+    "website": "https://www.numl.edu.pk",
+    "admissions": [
+      {
+        "session": "Spring 2027",
+        "deadline": "2027-01-15",
+        "source_url": "https://www.pakadmissions.com/national-university-of-modern-languages-islamabad-numl-spring-2027",
+        "groups": [
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Programs",
+            "level": "bachelor"
+          },
+          {
+            "name": "Diploma Functional Courses",
+            "level": "diploma"
+          },
+          {
+            "name": "PhD Programs",
+            "level": "doctorate"
+          },
+          {
+            "name": "MS Programs",
+            "level": "master"
+          },
+          {
+            "name": "MPhil Programs",
+            "level": "mphil"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "comsats-university-attock-comsats",
+    "name": "COMSATS University Attock (COMSATS)",
+    "source_url": "https://www.pakadmissions.com/comsats-university-attock-comsats",
+    "city": "Attock",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "General",
+    "website": "https://www.comsats.edu.pk",
+    "admissions": [
+      {
+        "session": "Spring Admission 2027",
+        "deadline": "2027-01-15",
+        "source_url": "https://www.pakadmissions.com/comsats-university-attock-comsats-spring-admission-2027",
+        "groups": [
+          "Arts and Humanities",
+          "General",
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Business Administration",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Computer Science",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Economics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS English",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Mathematics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Software Engineering",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Statistics",
+            "level": "bachelor"
+          },
+          {
+            "name": "PhD Computer Science",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Management Sciences",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Mathematics",
+            "level": "doctorate"
+          },
+          {
+            "name": "MS Business Administration",
+            "level": "master"
+          },
+          {
+            "name": "MS Computer Science",
+            "level": "master"
+          },
+          {
+            "name": "MS Mathematics",
+            "level": "master"
+          },
+          {
+            "name": "MS Software Engineering",
+            "level": "master"
+          },
+          {
+            "name": "MS Statistics",
+            "level": "master"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "comsats-university-wah-comsats",
+    "name": "COMSATS University Wah (COMSATS)",
+    "source_url": "https://www.pakadmissions.com/comsats-university-wah-comsats",
+    "city": "Wah",
+    "province": "kpk",
+    "sector": "public",
+    "kind": "General",
+    "website": "https://www.comsats.edu.pk",
+    "admissions": [
+      {
+        "session": "Spring Admission 2027",
+        "deadline": "2027-01-11",
+        "source_url": "https://www.pakadmissions.com/comsats-university-wah-comsats-spring-admission-2027",
+        "groups": [
+          "General",
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Accounting and Finance",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Business Administration",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Chemical Engineering",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Computer Science",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Mathematics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Software Engineering",
+            "level": "bachelor"
+          },
+          {
+            "name": "BSc Electrical Engineering",
+            "level": "bachelor"
+          },
+          {
+            "name": "BSc Mechanical Engineering",
+            "level": "bachelor"
+          },
+          {
+            "name": "PhD Business Administration",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Chemical Engineering",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Computer Science",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Electrical Engineering",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Management Sciences",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Mathematics",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Mechanical Engineering",
+            "level": "doctorate"
+          },
+          {
+            "name": "MS Business Administration",
+            "level": "master"
+          },
+          {
+            "name": "MS Chemical Engineering",
+            "level": "master"
+          },
+          {
+            "name": "MS Computer Science",
+            "level": "master"
+          },
+          {
+            "name": "MS Mathematics",
+            "level": "master"
+          },
+          {
+            "name": "MS Mechanical Engineering",
+            "level": "master"
+          },
+          {
+            "name": "MS Software Engineering",
+            "level": "master"
+          },
+          {
+            "name": "MSc Electrical Engineering",
+            "level": "master"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pir-mehr-ali-shah-arid-agriculture-university-pmas-aaur",
+    "name": "Pir Mehr Ali Shah Arid Agriculture University (PMAS-AAUR)",
+    "source_url": "https://www.pakadmissions.com/pir-mehr-ali-shah-arid-agriculture-university-pmas-aaur",
+    "city": "Rawalpindi",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "General",
+    "website": "https://www.uaar.edu.pk",
+    "admissions": [
+      {
+        "session": "Spring admissions 2027",
+        "deadline": "2027-01-07",
+        "source_url": "https://www.pakadmissions.com/pir-mehr-ali-shah-arid-agriculture-university-pmas-aaur-spring-admissions-2027",
+        "groups": [
+          "General",
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "PhD Agricultural Economics",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Agricultural Engineering",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Agronomy",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Animal Breeding and Genetics",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Computer Science",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Economics",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Entomology",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Food Technology",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Horticulture",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Livestock Management",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Management Sciences",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Plant Breeding and Genetics",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Plant Pathology",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Remote Sensing and GIS",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Soil Science",
+            "level": "doctorate"
+          },
+          {
+            "name": "MBA Evening",
+            "level": "master"
+          },
+          {
+            "name": "MS Management Sciences",
+            "level": "master"
+          },
+          {
+            "name": "MSc Hons Agricultural Economics",
+            "level": "master"
+          },
+          {
+            "name": "MSc Hons Agricultural Engineering",
+            "level": "master"
+          },
+          {
+            "name": "MSc Hons Agriculture Agronomy",
+            "level": "master"
+          },
+          {
+            "name": "MSc Hons Agriculture Entomology",
+            "level": "master"
+          },
+          {
+            "name": "MSc Hons Agriculture Horticulture",
+            "level": "master"
+          },
+          {
+            "name": "MSc Hons Agriculture Plant Breeding and Genetics",
+            "level": "master"
+          },
+          {
+            "name": "MSc Hons Agriculture Plant Pathology",
+            "level": "master"
+          },
+          {
+            "name": "MSc Hons Agriculture Soil Science",
+            "level": "master"
+          },
+          {
+            "name": "MSc Hons Energy Systems Engineering",
+            "level": "master"
+          },
+          {
+            "name": "MSc Hons Environmental Engineering and Management",
+            "level": "master"
+          },
+          {
+            "name": "MSc Hons Medical Entomology",
+            "level": "master"
+          },
+          {
+            "name": "MSc Hons Precision Agriculture",
+            "level": "master"
+          },
+          {
+            "name": "MSc Hons Water Resources Engineering and Management",
+            "level": "master"
+          },
+          {
+            "name": "MPhil Animal Breeding and Genetics",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Anthropology",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Economics",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Livestock Management",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Veterinary Microbiology",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Veterinary Parasitology",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Veterinary Pathology",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Veterinary Surgery",
+            "level": "mphil"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "college-of-nursing-rmu-r-g-h-rawalpindi-benazir-bhutto-hospital-con-rmu-bbh",
+    "name": "College of Nursing, RMU / R.G.H Rawalpindi (Benazir Bhutto Hospital) (CON-RMU-BBH)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-rmu-r-g-h-rawalpindi-benazir-bhutto-hospital-con-rmu-bbh",
+    "city": "Rawalpindi",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "Nursing",
+    "website": "",
+    "admissions": [
+      {
+        "session": "Admissions 2026-27",
+        "deadline": "2027-01-15",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-rmu-rgh-rawalpindi-benazir-bhutto-hospital-con-rmu-bbh-admissions-2026-27",
+        "groups": [
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Nursing Post RN",
+            "level": "bachelor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "comsats-university-vehari-comsats",
+    "name": "COMSATS University Vehari (COMSATS)",
+    "source_url": "https://www.pakadmissions.com/comsats-university-vehari-comsats",
+    "city": "Vehari",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "General",
+    "website": "https://www.comsats.edu.pk",
+    "admissions": [
+      {
+        "session": "Spring Admission 2027",
+        "deadline": "2027-01-22",
+        "source_url": "https://www.pakadmissions.com/comsats-university-vehari-comsats-spring-admission-2027",
+        "groups": [
+          "Arts and Humanities",
+          "General",
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Agricultural Sciences",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Biosciences",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Business Administration",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Computer Science",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Economics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS English",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Environmental Sciences",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Mathematics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Software Engineering",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Statistics",
+            "level": "bachelor"
+          },
+          {
+            "name": "PhD Biosciences",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Computer Science",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Environmental Sciences",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Mathematics",
+            "level": "doctorate"
+          },
+          {
+            "name": "MS Agricultural Sciences",
+            "level": "master"
+          },
+          {
+            "name": "MS Biosciences",
+            "level": "master"
+          },
+          {
+            "name": "MS Business Administration",
+            "level": "master"
+          },
+          {
+            "name": "MS Computer Science",
+            "level": "master"
+          },
+          {
+            "name": "MS Environmental Sciences",
+            "level": "master"
+          },
+          {
+            "name": "MS Mathematics",
+            "level": "master"
+          },
+          {
+            "name": "MS Software Engineering",
+            "level": "master"
+          },
+          {
+            "name": "MS Statistics",
+            "level": "master"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "lahore-university-of-biological-applied-sciences-lahore",
+    "name": "Lahore University of Biological & Applied Sciences, Lahore",
+    "source_url": "https://www.pakadmissions.com/lahore-university-of-biological-applied-sciences-lahore",
+    "city": "Lahore",
+    "province": "punjab",
+    "sector": "private",
+    "kind": "Medical",
+    "website": "",
+    "admissions": [
+      {
+        "session": "Spring Admission 2027",
+        "deadline": "2026-12-31",
+        "source_url": "https://www.pakadmissions.com/lahore-university-of-biological-amp-applied-sciences-lahore-spring-admission-2027",
+        "groups": [
+          "General",
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Aesthetics and Cosmetology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Anesthesia Technology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Artificial Intelligence",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Biotechnology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Clinical Psychology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Computer Science",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Dental Hygiene",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Forensic Science",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Human Nutrition and Dietetics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Medical Lab Technology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Nursing (Generic)",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Operation Theatre Technology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Radiography and Imaging Technology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Ultrasound and Sonography",
+            "level": "bachelor"
+          },
+          {
+            "name": "MS Physical Therapy",
+            "level": "master"
+          },
+          {
+            "name": "MPhil Biotechnology",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Human Nutrition and Dietetics",
+            "level": "mphil"
+          },
+          {
+            "name": "MPhil Pharmacy practice",
+            "level": "mphil"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "states-institute-of-nursing-and-allied-health-sciences-jhang",
+    "name": "States Institute of Nursing and Allied Health Sciences Jhang",
+    "source_url": "https://www.pakadmissions.com/states-institute-of-nursing-and-allied-health-sciences-jhang",
+    "city": "Jhang",
+    "province": "punjab",
+    "sector": "public",
+    "kind": "General",
+    "website": "",
+    "admissions": [
+      {
+        "session": "Admissions 2026",
+        "deadline": "2027-01-15",
+        "source_url": "https://www.pakadmissions.com/states-institute-of-nursing-and-allied-health-sciences-jhang-admissions-2026",
+        "groups": [
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "LHV Lady Health Visitor",
+            "level": "associate degree"
+          },
+          {
+            "name": "BS Nursing",
+            "level": "bachelor"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "university-of-mianwali-um",
     "name": "University of Mianwali (UM)",
     "source_url": "https://www.pakadmissions.com/university-of-mianwali-um",
@@ -3461,91 +3105,64 @@
     ]
   },
   {
-    "slug": "shaheed-benazir-bhutto-university-of-veterinary-animal-sciences-sakrand-sbbuvas",
-    "name": "Shaheed Benazir Bhutto University of Veterinary & Animal Sciences Sakrand (SBBUVAS)",
-    "source_url": "https://www.pakadmissions.com/shaheed-benazir-bhutto-university-of-veterinary-animal-sciences-sakrand-sbbuvas",
-    "city": "Sakrand",
-    "province": "sindh",
+    "slug": "college-of-nursing-kemu-mayo-hospital-lahore-con-kemu",
+    "name": "College of Nursing, KEMU / Mayo Hospital, Lahore (CON-KEMU)",
+    "source_url": "https://www.pakadmissions.com/college-of-nursing-kemu-mayo-hospital-lahore-con-kemu",
+    "city": "Lahore",
+    "province": "punjab",
     "sector": "public",
-    "kind": "",
-    "website": "https://www.sbbuvas.edu.pk",
+    "kind": "Nursing",
+    "website": "",
     "admissions": [
       {
-        "session": "MPhil Admissions 2027",
-        "deadline": "2027-01-05",
-        "source_url": "https://www.pakadmissions.com/shaheed-benazir-bhutto-university-of-veterinary-animal-sciences-sakrand-sbbuvas-mphil-admissions-2027",
-        "groups": [],
+        "session": "Admissions 2026-27",
+        "deadline": "2027-01-15",
+        "source_url": "https://www.pakadmissions.com/college-of-nursing-kemu-mayo-hospital-lahore-con-kemu-admissions-2026-27",
+        "groups": [
+          "General / Other"
+        ],
         "programs": [
           {
-            "name": "Mphil",
-            "level": "mphil"
+            "name": "BS Nursing Post RN",
+            "level": "bachelor"
           }
         ]
       }
     ]
   },
   {
-    "slug": "jinnah-university-for-women-karachi-juw",
-    "name": "Jinnah University for Women Karachi (JUW)",
-    "source_url": "https://www.pakadmissions.com/jinnah-university-for-women-karachi-juw",
-    "city": "Karachi",
-    "province": "sindh",
-    "sector": "private",
+    "slug": "comsats-university-lahore-comsats",
+    "name": "COMSATS University Lahore (COMSATS)",
+    "source_url": "https://www.pakadmissions.com/comsats-university-lahore-comsats",
+    "city": "Lahore",
+    "province": "punjab",
+    "sector": "public",
     "kind": "General",
-    "website": "https://www.juw.edu.pk",
+    "website": "https://www.comsats.edu.pk",
     "admissions": [
       {
         "session": "Spring Admission 2027",
-        "deadline": "2026-12-31",
-        "source_url": "https://www.pakadmissions.com/jinnah-university-for-women-karachi-juw-spring-admission-2027",
+        "deadline": "2027-01-04",
+        "source_url": "https://www.pakadmissions.com/comsats-university-lahore-comsats-spring-admission-2027",
         "groups": [
-          "Arts and Humanities",
           "General",
           "General / Other"
         ],
         "programs": [
           {
-            "name": "ADP Accounting",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Banking",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Economics and Finance",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP English",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP International Relations",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Mathematics",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Media Studies",
-            "level": "associate degree"
-          },
-          {
-            "name": "ADP Psychology",
-            "level": "associate degree"
+            "name": "BS Accounting and Finance",
+            "level": "bachelor"
           },
           {
             "name": "BS Artificial Intelligence",
             "level": "bachelor"
           },
           {
-            "name": "BS Biology",
+            "name": "BS Business Administration",
             "level": "bachelor"
           },
           {
-            "name": "BS Biotechnology",
+            "name": "BS Chemical Engineering",
             "level": "bachelor"
           },
           {
@@ -3553,11 +3170,11 @@
             "level": "bachelor"
           },
           {
-            "name": "BS Data Science",
+            "name": "BS Cyber Security",
             "level": "bachelor"
           },
           {
-            "name": "BS Food Science and Technology",
+            "name": "BS Data Science",
             "level": "bachelor"
           },
           {
@@ -3565,11 +3182,313 @@
             "level": "bachelor"
           },
           {
-            "name": "BS Molecular Biology",
+            "name": "BS Psychology",
             "level": "bachelor"
           },
           {
-            "name": "Doctor of Pharmacy PharmD",
+            "name": "BS Software Engineering",
+            "level": "bachelor"
+          },
+          {
+            "name": "BSc Electrical Engineering",
+            "level": "bachelor"
+          },
+          {
+            "name": "BSc Mechanical Engineering",
+            "level": "bachelor"
+          },
+          {
+            "name": "PhD Business Administration",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Computer Science",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Electrical Engineering",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Management Sciences",
+            "level": "doctorate"
+          },
+          {
+            "name": "PhD Mechanical Engineering",
+            "level": "doctorate"
+          },
+          {
+            "name": "MS Artificial Intelligence",
+            "level": "master"
+          },
+          {
+            "name": "MS Business Administration",
+            "level": "master"
+          },
+          {
+            "name": "MS Chemical Engineering",
+            "level": "master"
+          },
+          {
+            "name": "MS Computer Science",
+            "level": "master"
+          },
+          {
+            "name": "MS Cyber Security",
+            "level": "master"
+          },
+          {
+            "name": "MS Data Science",
+            "level": "master"
+          },
+          {
+            "name": "MS Mathematics",
+            "level": "master"
+          },
+          {
+            "name": "MS Mechanical Engineering",
+            "level": "master"
+          },
+          {
+            "name": "MS Project Management",
+            "level": "master"
+          },
+          {
+            "name": "MS Software Engineering",
+            "level": "master"
+          },
+          {
+            "name": "MSc Electrical Engineering",
+            "level": "master"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "zia-ud-din-university-zdu",
+    "name": "Zia-ud-Din University (ZDU)",
+    "source_url": "https://www.pakadmissions.com/zia-ud-din-university-zdu",
+    "city": "Karachi",
+    "province": "sindh",
+    "sector": "private",
+    "kind": "",
+    "website": "https://www.zu.edu.pk",
+    "admissions": [
+      {
+        "session": "Postgraduate Admissions 2027",
+        "deadline": "2026-12-26",
+        "source_url": "https://www.pakadmissions.com/zia-ud-din-university-zdu-postgraduate-admissions-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Post Graduate Program",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cadet-college-larkana",
+    "name": "Cadet College Larkana",
+    "source_url": "https://www.pakadmissions.com/cadet-college-larkana",
+    "city": "Larkana",
+    "province": "sindh",
+    "sector": "public",
+    "kind": "",
+    "website": "",
+    "admissions": [
+      {
+        "session": "VII and VIII Admission 2027",
+        "deadline": "2027-01-10",
+        "source_url": "https://www.pakadmissions.com/cadet-college-larkana-vii-and-viii-admission-2027",
+        "groups": [],
+        "programs": [
+          {
+            "name": "VIII Class",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "bakhtawar-cadet-college-for-girls-nawabshah",
+    "name": "Bakhtawar Cadet College for Girls Nawabshah",
+    "source_url": "https://www.pakadmissions.com/bakhtawar-cadet-college-for-girls-nawabshah",
+    "city": "Nawabshah",
+    "province": "sindh",
+    "sector": "private",
+    "kind": "",
+    "website": "",
+    "admissions": [
+      {
+        "session": "Admissions 2026",
+        "deadline": "2027-01-16",
+        "source_url": "https://www.pakadmissions.com/bakhtawar-cadet-college-for-girls-nawabshah-admissions-2026",
+        "groups": [],
+        "programs": [
+          {
+            "name": "Class VIII",
+            "level": "other"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "nims-medical-complex-abbottabad",
+    "name": "NIMS Medical Complex Abbottabad",
+    "source_url": "https://www.pakadmissions.com/nims-medical-complex-abbottabad",
+    "city": "Abbottabad",
+    "province": "kpk",
+    "sector": "private",
+    "kind": "Medical",
+    "website": "",
+    "admissions": [
+      {
+        "session": "Admissions Fall 2026",
+        "deadline": "2026-12-31",
+        "source_url": "https://www.pakadmissions.com/nims-medical-complex-abbottabad-admissions-fall-2026",
+        "groups": [
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Nursing",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Radiology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BSc Post RN",
+            "level": "bachelor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hamdard-university-islamabad-campus-hamdard",
+    "name": "Hamdard University Islamabad Campus (Hamdard)",
+    "source_url": "https://www.pakadmissions.com/hamdard-university-islamabad-campus-hamdard",
+    "city": "Islamabad",
+    "province": "ict",
+    "sector": "private",
+    "kind": "General",
+    "website": "https://www.hamdard.edu.pk",
+    "admissions": [
+      {
+        "session": "Spring Admission 2027",
+        "deadline": "2027-01-15",
+        "source_url": "https://www.pakadmissions.com/hamdard-university-islamabad-campus-hamdard-spring-admission-2027",
+        "groups": [
+          "Arts and Humanities",
+          "General",
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "ADP Accounting and Finance",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Cloud Applications Development and Operations",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Computer Networking",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Digital Forensics and Cyber Security",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Digital Marketing",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Education",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP English",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Psychology",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Robotics and Intelligent Systems",
+            "level": "associate degree"
+          },
+          {
+            "name": "ADP Web Designing and Development",
+            "level": "associate degree"
+          },
+          {
+            "name": "Bachelor of Computer Arts",
+            "level": "bachelor"
+          },
+          {
+            "name": "BBA 2 Years",
+            "level": "bachelor"
+          },
+          {
+            "name": "BEd 1.5 Years",
+            "level": "bachelor"
+          },
+          {
+            "name": "BEd 2.5 Years",
+            "level": "bachelor"
+          },
+          {
+            "name": "BEd 4 Years Hons",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Accounting and Finance",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Accounting and Finance (2 Years for CAF)",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Cloud Applications Development and Operations",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Digital Forensics and Cyber Security",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Digital Marketing",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Digital Systems and Web Technology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS English",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Human Nutrition and Dietetics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Psychology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Robotics and Intelligent Systems",
             "level": "bachelor"
           },
           {
@@ -3577,108 +3496,189 @@
             "level": "bachelor"
           },
           {
-            "name": "PhD Biotechnology",
-            "level": "doctorate"
+            "name": "LLB 4 Years",
+            "level": "bachelor"
           },
           {
-            "name": "PhD Business Administration",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Chemistry",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Economics",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Education",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Food Science and Technology",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Human Nutrition and Dietetics",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Microbiology",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Software Engineering",
-            "level": "doctorate"
-          },
-          {
-            "name": "PhD Zoology",
-            "level": "doctorate"
-          },
-          {
-            "name": "MBA 1.5 Years",
+            "name": "MBA Business Graduates",
             "level": "master"
           },
           {
-            "name": "MBA 2 Years",
+            "name": "MBA Non-Business Graduates",
             "level": "master"
           },
           {
-            "name": "MBA Health and Management Sciences",
+            "name": "MS Computer Science",
             "level": "master"
           },
           {
-            "name": "MPhil Biotechnology",
-            "level": "mphil"
+            "name": "MS Management Sciences",
+            "level": "master"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "my-university-islamabad-myu",
+    "name": "MY University Islamabad (MYU)",
+    "source_url": "https://www.pakadmissions.com/my-university-islamabad-myu",
+    "city": "Islamabad",
+    "province": "ict",
+    "sector": "private",
+    "kind": "General",
+    "website": "https://myu.edu.pk/",
+    "admissions": [
+      {
+        "session": "Fall Admissions 2026",
+        "deadline": "2026-12-26",
+        "source_url": "https://www.pakadmissions.com/my-university-islamabad-myu-fall-admissions-2026",
+        "groups": [
+          "Arts and Humanities",
+          "General",
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Anesthesia Technology",
+            "level": "bachelor"
           },
           {
-            "name": "MPhil Business Administration",
-            "level": "mphil"
+            "name": "BS Artificial Intelligence",
+            "level": "bachelor"
           },
           {
-            "name": "MPhil Chemistry",
-            "level": "mphil"
+            "name": "BS Clinical Psychology",
+            "level": "bachelor"
           },
           {
-            "name": "MPhil Economics",
-            "level": "mphil"
+            "name": "BS Computer Sciences",
+            "level": "bachelor"
           },
           {
-            "name": "MPhil Education",
-            "level": "mphil"
+            "name": "BS Cyber Security",
+            "level": "bachelor"
           },
           {
-            "name": "MPhil Food Science and Technology",
-            "level": "mphil"
+            "name": "BS Dental Technology",
+            "level": "bachelor"
           },
           {
-            "name": "MPhil Human Nutrition and Dietetics",
-            "level": "mphil"
+            "name": "BS English",
+            "level": "bachelor"
           },
           {
-            "name": "MPhil Microbiology",
-            "level": "mphil"
+            "name": "BS Gynecological Care Technology",
+            "level": "bachelor"
           },
           {
-            "name": "MPhil Pharmaceutical Chemistry",
-            "level": "mphil"
+            "name": "BS International Relations",
+            "level": "bachelor"
           },
           {
-            "name": "MPhil Pharmacology",
-            "level": "mphil"
+            "name": "BS Medical Lab Technology",
+            "level": "bachelor"
           },
           {
-            "name": "MPhil Pharmacy practice",
-            "level": "mphil"
+            "name": "BS Psychology",
+            "level": "bachelor"
           },
           {
-            "name": "MPhil Software Engineering",
-            "level": "mphil"
+            "name": "BS Radiography and Imaging Technology",
+            "level": "bachelor"
           },
           {
-            "name": "MPhil Zoology",
-            "level": "mphil"
+            "name": "BS Software Engineering",
+            "level": "bachelor"
+          },
+          {
+            "name": "BSc Civil Engineering",
+            "level": "bachelor"
+          },
+          {
+            "name": "Doctor of Pharmacy",
+            "level": "bachelor"
+          },
+          {
+            "name": "DPT Physical Therapy",
+            "level": "bachelor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "foundation-university-islamabad-fui",
+    "name": "Foundation University Islamabad (FUI)",
+    "source_url": "https://www.pakadmissions.com/foundation-university-islamabad-fui",
+    "city": "Islamabad",
+    "province": "ict",
+    "sector": "private",
+    "kind": "General",
+    "website": "https://www.fui.edu.pk",
+    "admissions": [
+      {
+        "session": "Spring Admission 2027",
+        "deadline": "2027-01-21",
+        "source_url": "https://www.pakadmissions.com/foundation-university-islamabad-fui-spring-admission-2027",
+        "groups": [
+          "General",
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Dental Technology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Human Nutrition and Dietetics",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Medical Imaging Technology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Medical Laboratory Technology",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Optometry",
+            "level": "bachelor"
+          },
+          {
+            "name": "BS Surgical Technology",
+            "level": "bachelor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "islamabad-medical-dental-college-imdc",
+    "name": "Islamabad Medical & Dental College (IMDC)",
+    "source_url": "https://www.pakadmissions.com/islamabad-medical-dental-college-imdc",
+    "city": "Islamabad",
+    "province": "ict",
+    "sector": "private",
+    "kind": "Medical",
+    "website": "",
+    "admissions": [
+      {
+        "session": "AHS Admission 2026",
+        "deadline": "2026-12-31",
+        "source_url": "https://www.pakadmissions.com/islamabad-medical-amp-dental-college-imdc-ahs-admission-2026",
+        "groups": [
+          "General / Other"
+        ],
+        "programs": [
+          {
+            "name": "BS Medical Lab Technology",
+            "level": "bachelor"
+          },
+          {
+            "name": "Doctor of Physical Therapy",
+            "level": "bachelor"
           }
         ]
       }
