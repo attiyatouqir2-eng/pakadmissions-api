@@ -1,43 +1,10 @@
-# PakAdmissions Scraper and REST API
+## Running
 
-A Python scraper and FastAPI REST API that collects university admission information from https://www.pakadmissions.com/admissions.
+    python scraper.py          # collect fresh data
+    python check.py            # run checks
+    uvicorn api:app --reload   # start API, open /docs
 
-## Requirements
+Endpoints: `/universities`, `/universities/{slug}`, `/filters`
 
-- Python 3.12
-- Git
-- A GitHub account with access to this repository
-
-## Getting the Code
-
-Open a terminal (PowerShell on Windows, Terminal on macOS/Linux) and run:
-
-```bash
-git clone https://github.com/attiyatouqir2-eng/pakadmissions-api.git
-cd pakadmissions-api
-```
-
-## Setting Up the Environment
-
-Create a virtual environment named `.venv`:
-
-```bash
-python3.12 -m venv .venv          # Windows: py -3.12 -m venv .venv
-```
-
-Activate it:
-
-```bash
-source .venv/bin/activate         # macOS/Linux
-.venv\Scripts\Activate.ps1        # Windows PowerShell
-```
-
-Install the exact dependency versions:
-
-```bash
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
-
-The `.venv` folder is not stored in GitHub. Every developer creates their own with the steps above.
-
+GitHub Actions refreshes the data daily around 1 AM Pakistan time.
+Run `git pull` to get the latest data.
